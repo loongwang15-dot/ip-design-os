@@ -1,0 +1,36 @@
+{
+  "version": "1.0.0",
+  "updated": "2026-09-25",
+  "ppe": {
+    "PPE-PROVISION-001": {
+      "name": "个体防护装备配备规范 总则",
+      "standard": "GB 39800.1-2020",
+      "path": "01_DATA/PPE/PPE-PROVISION-001.md",
+      "status": "REVIEW"
+    },
+    "PPE-HELMET-001": {
+      "name": "安全帽",
+      "standard": "GB 2811-2019",
+      "path": "01_DATA/PPE/PPE-HELMET-001.md",
+      "status": "REVIEW"
+    },
+    "PPE-HARNESS-001": {
+      "name": "坠落防护安全带",
+      "standard": "GB 6095-2021",
+      "path": "01_DATA/PPE/PPE-HARNESS-001.md",
+      "status": "REVIEW"
+    },
+    "PPE-SHOE-001": {
+      "name": "安全鞋",
+      "standard": "GB 21148-2020",
+      "path": "01_DATA/PPE/PPE-SHOE-001.md",
+      "status": "REVIEW"
+    },
+    "PPE-RESPIRATOR-001": {
+      "name": "防颗粒物呼吸器",
+      "standard": "GB 2626-2019",
+      "path": "01_DATA/PPE/PPE-RESPIRATOR-001.md",
+      "status": "REVIEW"
+    }
+  }
+}
