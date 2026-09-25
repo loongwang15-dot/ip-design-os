@@ -1,6 +1,6 @@
 {
-  "version": "1.2.0",
-  "updated": "2026-09-25",
+  "version": "1.3.0",
+  "updated": "2026-09-26",
   "ppe": {
     "PPE-PROVISION-001": {"name": "个体防护装备配备规范 总则", "standard": "GB 39800.1-2020", "path": "01_DATA/PPE/PPE-PROVISION-001.md", "status": "REVIEW"},
     "PPE-HELMET-001": {"name": "安全帽", "standard": "GB 2811-2019", "path": "01_DATA/PPE/PPE-HELMET-001.md", "status": "REVIEW"},
@@ -16,7 +16,13 @@
     "SCENE-CONSTRUCTION-HEIGHT-001": {"name": "建筑施工高处作业安全", "standard": "JGJ 80-2016", "path": "01_DATA/SCENE/SCENE-CONSTRUCTION-HEIGHT-001.md", "status": "REVIEW"},
     "SCENE-CHEMICAL-001": {"name": "化工石化行业作业防护", "standard": "GB 39800.2-2020", "path": "01_DATA/SCENE/SCENE-CHEMICAL-001.md", "status": "REVIEW"},
     "SCENE-MINING-001": {"name": "非煤矿山作业防护", "standard": "GB 39800.4-2020", "path": "01_DATA/SCENE/SCENE-MINING-001.md", "status": "REVIEW"},
-    "SCENE-ELECTRICAL-001": {"name": "电力行业作业防护", "standard": "GB 39800.6-2020", "path": "01_DATA/SCENE/SCENE-ELECTRICAL-001.md", "status": "REVIEW"},
-    "SCENE-WELDING-001": {"name": "焊接与热加工作业防护", "standard": "GB 39800.3-2020", "path": "01_DATA/SCENE/SCENE-WELDING-001.md", "status": "REVIEW"}
+    "SCENE-ELECTRICAL-001": {"name": "电力行业作业防护", "standard": "GB 39800.6-2023", "path": "01_DATA/SCENE/SCENE-ELECTRICAL-001.md", "status": "REVIEW"},
+    "SCENE-WELDING-001": {"name": "焊接与热加工作业防护", "standard": "GB 39800.3-2020", "path": "01_DATA/SCENE/SCENE-WELDING-001.md", "status": "REVIEW"},
+    "SCENE-METALLURGY-001": {"name": "冶金有色行业作业防护", "standard": "GB 39800.3-2020", "path": "01_DATA/SCENE/SCENE-METALLURGY-001.md", "status": "REVIEW"},
+    "SCENE-BUILDING_MATERIAL-001": {"name": "建材行业作业防护", "standard": "GB 39800.5-2023", "path": "01_DATA/SCENE/SCENE-BUILDING_MATERIAL-001.md", "status": "REVIEW"},
+    "SCENE-ELECTRONICS-001": {"name": "电子行业作业防护", "standard": "GB 39800.7-2023", "path": "01_DATA/SCENE/SCENE-ELECTRONICS-001.md", "status": "REVIEW"},
+    "SCENE-MACHINERY-001": {"name": "机械制造行业作业防护", "standard": "GB 39800.10-2025", "path": "01_DATA/SCENE/SCENE-MACHINERY-001.md", "status": "REVIEW"},
+    "SCENE-AUTOMOTIVE-001": {"name": "汽车制造行业作业防护", "standard": "GB 39800.9-2024", "path": "01_DATA/SCENE/SCENE-AUTOMOTIVE-001.md", "status": "REVIEW"},
+    "SCENE-SHIPBUILDING-001": {"name": "船舶制造与修理作业防护", "standard": "GB 39800.8-2024", "path": "01_DATA/SCENE/SCENE-SHIPBUILDING-001.md", "status": "REVIEW"}
   }
 }
