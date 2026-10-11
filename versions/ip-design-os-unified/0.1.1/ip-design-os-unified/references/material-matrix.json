@@ -1,0 +1,287 @@
+{
+  "static": 24,
+  "gif_on_request": 7,
+  "total": 31,
+  "count_basis": "explicit user confirmation; eight emoji variants count as one set",
+  "materials": [
+    {
+      "id": "ASSET-01",
+      "name": "资产说明页",
+      "primary": "CHARACTER",
+      "default_static_scope": true,
+      "unit_count": 1,
+      "variant_count": 1,
+      "gif_semantics": "N/A"
+    },
+    {
+      "id": "ASSET-02",
+      "name": "三视图",
+      "primary": "THREEVIEW",
+      "default_static_scope": true,
+      "unit_count": 1,
+      "variant_count": 1,
+      "gif_semantics": "N/A"
+    },
+    {
+      "id": "ASSET-03",
+      "name": "色值规范",
+      "primary": "COLOR",
+      "default_static_scope": true,
+      "unit_count": 1,
+      "variant_count": 1,
+      "gif_semantics": "N/A"
+    },
+    {
+      "id": "ASSET-04",
+      "name": "辅助图形",
+      "primary": "VISUAL-DESIGN",
+      "default_static_scope": true,
+      "unit_count": 1,
+      "variant_count": 1,
+      "gif_semantics": "N/A"
+    },
+    {
+      "id": "ASSET-05",
+      "name": "配角",
+      "primary": "SIDE-CHARACTER",
+      "default_static_scope": true,
+      "unit_count": 1,
+      "variant_count": 1,
+      "gif_semantics": "N/A"
+    },
+    {
+      "id": "WORKWEAR-01",
+      "name": "建筑",
+      "primary": "WORKWEAR",
+      "default_static_scope": true,
+      "unit_count": 1,
+      "variant_count": 1,
+      "gif_semantics": "N/A"
+    },
+    {
+      "id": "WORKWEAR-02",
+      "name": "化工",
+      "primary": "WORKWEAR",
+      "default_static_scope": true,
+      "unit_count": 1,
+      "variant_count": 1,
+      "gif_semantics": "N/A"
+    },
+    {
+      "id": "WORKWEAR-03",
+      "name": "矿山",
+      "primary": "WORKWEAR",
+      "default_static_scope": true,
+      "unit_count": 1,
+      "variant_count": 1,
+      "gif_semantics": "N/A"
+    },
+    {
+      "id": "WORKWEAR-04",
+      "name": "快递员",
+      "primary": "WORKWEAR",
+      "default_static_scope": true,
+      "unit_count": 1,
+      "variant_count": 1,
+      "gif_semantics": "N/A"
+    },
+    {
+      "id": "WORKWEAR-05",
+      "name": "外卖小哥",
+      "primary": "WORKWEAR",
+      "default_static_scope": true,
+      "unit_count": 1,
+      "variant_count": 1,
+      "gif_semantics": "N/A"
+    },
+    {
+      "id": "COMIC-01",
+      "name": "错误纠正",
+      "primary": "COMIC",
+      "default_static_scope": true,
+      "unit_count": 1,
+      "variant_count": 1,
+      "gif_semantics": "N/A"
+    },
+    {
+      "id": "COMIC-02",
+      "name": "知识问答",
+      "primary": "COMIC",
+      "default_static_scope": true,
+      "unit_count": 1,
+      "variant_count": 1,
+      "gif_semantics": "N/A"
+    },
+    {
+      "id": "COMIC-03",
+      "name": "案例演绎",
+      "primary": "COMIC",
+      "default_static_scope": true,
+      "unit_count": 1,
+      "variant_count": 1,
+      "gif_semantics": "N/A"
+    },
+    {
+      "id": "COMIC-04",
+      "name": "正确示范",
+      "primary": "COMIC",
+      "default_static_scope": true,
+      "unit_count": 1,
+      "variant_count": 1,
+      "gif_semantics": "N/A"
+    },
+    {
+      "id": "POSTER-01",
+      "name": "风险警示",
+      "primary": "POSTER",
+      "default_static_scope": true,
+      "unit_count": 1,
+      "variant_count": 1,
+      "gif_semantics": "N/A"
+    },
+    {
+      "id": "POSTER-02",
+      "name": "正确操作",
+      "primary": "POSTER",
+      "default_static_scope": true,
+      "unit_count": 1,
+      "variant_count": 1,
+      "gif_semantics": "N/A"
+    },
+    {
+      "id": "POSTER-03",
+      "name": "场景教育",
+      "primary": "POSTER",
+      "default_static_scope": true,
+      "unit_count": 1,
+      "variant_count": 1,
+      "gif_semantics": "N/A"
+    },
+    {
+      "id": "POSTER-04",
+      "name": "情绪传播",
+      "primary": "POSTER",
+      "default_static_scope": true,
+      "unit_count": 1,
+      "variant_count": 1,
+      "gif_semantics": "N/A"
+    },
+    {
+      "id": "EMOJI-01",
+      "name": "八款静态表情一套",
+      "primary": "STATIC-EMOJI",
+      "default_static_scope": true,
+      "unit_count": 1,
+      "variant_count": 8,
+      "gif_semantics": "N/A"
+    },
+    {
+      "id": "PRODUCT-01",
+      "name": "冰箱贴",
+      "primary": "CULTURAL-PRODUCT",
+      "default_static_scope": true,
+      "unit_count": 1,
+      "variant_count": 1,
+      "gif_semantics": "N/A"
+    },
+    {
+      "id": "PRODUCT-02",
+      "name": "水杯",
+      "primary": "CULTURAL-PRODUCT",
+      "default_static_scope": true,
+      "unit_count": 1,
+      "variant_count": 1,
+      "gif_semantics": "N/A"
+    },
+    {
+      "id": "PRODUCT-03",
+      "name": "抱枕",
+      "primary": "CULTURAL-PRODUCT",
+      "default_static_scope": true,
+      "unit_count": 1,
+      "variant_count": 1,
+      "gif_semantics": "N/A"
+    },
+    {
+      "id": "PRODUCT-04",
+      "name": "手提袋",
+      "primary": "CULTURAL-PRODUCT",
+      "default_static_scope": true,
+      "unit_count": 1,
+      "variant_count": 1,
+      "gif_semantics": "N/A"
+    },
+    {
+      "id": "PRODUCT-05",
+      "name": "临时停车牌",
+      "primary": "CULTURAL-PRODUCT",
+      "default_static_scope": true,
+      "unit_count": 1,
+      "variant_count": 1,
+      "gif_semantics": "N/A"
+    },
+    {
+      "id": "GIF-01",
+      "name": "按需GIF名额01",
+      "primary": "GIF",
+      "default_static_scope": false,
+      "unit_count": 1,
+      "variant_count": 1,
+      "gif_semantics": null
+    },
+    {
+      "id": "GIF-02",
+      "name": "按需GIF名额02",
+      "primary": "GIF",
+      "default_static_scope": false,
+      "unit_count": 1,
+      "variant_count": 1,
+      "gif_semantics": null
+    },
+    {
+      "id": "GIF-03",
+      "name": "按需GIF名额03",
+      "primary": "GIF",
+      "default_static_scope": false,
+      "unit_count": 1,
+      "variant_count": 1,
+      "gif_semantics": null
+    },
+    {
+      "id": "GIF-04",
+      "name": "按需GIF名额04",
+      "primary": "GIF",
+      "default_static_scope": false,
+      "unit_count": 1,
+      "variant_count": 1,
+      "gif_semantics": null
+    },
+    {
+      "id": "GIF-05",
+      "name": "按需GIF名额05",
+      "primary": "GIF",
+      "default_static_scope": false,
+      "unit_count": 1,
+      "variant_count": 1,
+      "gif_semantics": null
+    },
+    {
+      "id": "GIF-06",
+      "name": "按需GIF名额06",
+      "primary": "GIF",
+      "default_static_scope": false,
+      "unit_count": 1,
+      "variant_count": 1,
+      "gif_semantics": null
+    },
+    {
+      "id": "GIF-07",
+      "name": "按需GIF名额07",
+      "primary": "GIF",
+      "default_static_scope": false,
+      "unit_count": 1,
+      "variant_count": 1,
+      "gif_semantics": null
+    }
+  ]
+}

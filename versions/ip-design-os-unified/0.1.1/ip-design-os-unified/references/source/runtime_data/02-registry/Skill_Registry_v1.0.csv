@@ -1,0 +1,17 @@
+﻿Skill ID,Skill名称,Skill类型,所属Master,当前版本,当前状态,Canonical Source,依赖 Skill,下游 Skill,关联资产,是否已经标准化,是否已有部署文件,是否可以迁移 Lovart,迁移状态
+SEH-KH-001,AI设计工作知识中枢,Engineering/System,SEH,SEH v2.3,RECOVERED,AI设计工作知识中枢_v1.0.md,—,全局A/B/C/D及早期Skill工程基础,SEH治理,RECOVERED,YES,YES,YES,YES
+IPOS-MASTER-001,IP Design OS Master,Master,IP Design OS Master,v1.0,RECOVERED,IP_Design_OS_Master_Skill_v1.0.md,SEH; Asset; Knowledge; QA; Visual Service,全部IP生产Skill,IP Design OS,RECOVERED,YES,YES,YES,YES
+IPOS-IPCHAR-001,IP人物设定 / IP人物设计,Production,IP Design OS Master,v1.0（源文件未在文件名中显式标版，正文为1.0）,RECOVERED,ip-character-definition.SKILL.md,Master; IP Master; Reference Assets,三视图; 色彩; 表情; GIF; 服装; 场景; 海报; 条漫; 文创,Character DNA / Character Lock,RECOVERED,YES,YES,YES,YES
+IPOS-THREEVIEW-001,三视图,Production/Asset,IP Design OS Master,v1.0.0,RECOVERED (REBUILT),IP_Three_View_Extension_SKILL.md,IP人物,职业服装; 表情; 海报; 条漫; 其他物料,Three-View Asset,RECOVERED,YES,YES,PENDING,PENDING
+IPOS-WORKWEAR-001,职业服装延展,Production/Asset,IP Design OS Master,v1.0,RECOVERED (REBUILT),occupational-clothing-asset-skill.SKILL.md,IP Master; 行业知识; PPE资源,海报; 条漫; 场景; 物料,Workwear Asset,RECOVERED,YES,YES,PENDING,PENDING
+IPOS-COLOR-001,色彩规范,Production/Asset,IP Design OS Master,v1.0.0,RECOVERED (REBUILT),color-system.SKILL.md,IP Master,海报; 条漫; GIF; 物料,Color System,RECOVERED,YES,YES,PENDING,PENDING
+IPOS-STATIC-EMOJI-001,八大基础静态表情包,Production/Asset,IP Design OS Master,v1.1,RECOVERED,Basic_IP_Expression_Sticker_Skill_v1.1.md,IP Master; Character Lock; Typography/Text QA,GIF; 海报; 传播物料,Static Emoji Set,RECOVERED,YES,YES,YES,YES
+IPOS-DYNAMIC-GIF-001,动态表情包 GIF,Production,IP Design OS Master,v1.0,RECOVERED (REBUILT),Dynamic_Sticker_Animation_Skill.skill.md,Static Emoji; IP Master,传播物料,GIF,RECOVERED,YES,YES,PENDING,PENDING
+IPOS-POSTER-001,IP提案海报,Production,IP Design OS Master,v1.0,RECOVERED (REBUILT),IP_Poster_Design_Skill_v1.0.skill.md,IP Master; Color; Workwear; Resource Library; Visual Service,宣传物料,Poster,RECOVERED,YES,YES,PENDING,PENDING
+IPOS-COMIC-001,主题条漫,Production,IP Design OS Master,v2.0,RECOVERED,Comic_Strip_Design_Workflow_Skill_v2.0.md,IP; Character; Scene; Resource Library; Visual Service,主题传播物料,Comic Panels / Scene / Shot,RECOVERED,YES,YES,YES,YES
+IPOS-SUPPORT-001,配角形象设计,Production/Asset,IP Design OS Master,v1.0.0,RECOVERED (REBUILT),side_character_design.skill.md,IP Master; Character DNA,条漫; 海报; 场景; 物料,Supporting Character,RECOVERED,YES,YES,PENDING,PENDING
+IPOS-VISUAL-001,IP视觉设计规范,Internal Capability / Service,IP Design OS Master,v1.0.0,RECOVERED,IP视觉设计规范Skill_V1.0.0.md,IP Master; Production Skills,所有生产Skill的视觉服务,Visual Rules / Visual QA,RECOVERED,YES,YES,YES,YES
+IPOS-TEXTQA-001,底层文字质检 QA,Internal Capability,IP Design OS Master,v1.0,RECOVERED (REBUILT),Text_QA_Skill_SKILL.md,All text-bearing Skills,静态表情; 海报; 条漫等,Text QA,RECOVERED,YES,YES,PENDING,PENDING
+IPOS-ASSET-001,资源接口 / Asset Interface,Internal Capability,IP Design OS Master,v1.0.0,RECOVERED (REBUILT),Asset_Interface_SKILL.md,All Production Skills,All asset-consuming Skills,Asset Registry,RECOVERED,YES,YES,PENDING,PENDING
+IPOS-QA-001,QA Framework,Internal Capability,IP Design OS Master,待核实,HISTORICAL DEPLOYMENT ONLY,旧部署包摘要,All Production Skills,Master,QA Report,BLOCKED,YES,YES,BLOCKED,NO
+WIP-RESOURCE-001,工伤预防资源库 Skill,Knowledge / Resource,SEH,v1.1.0,RECOVERED (SPEC PACKAGE),工伤预防资源库_Skill规范版_V1.1（README+00_MASTER 12文件）,Industry/PPE/Scene/Region/Knowledge,IP Design OS; Workwear; Comic; Poster,Resource Library,RECOVERED,YES,YES,PENDING,PENDING

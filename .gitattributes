@@ -1,0 +1,2 @@
+# Preserve versioned delivery bytes for SHA-256 verification.
+versions/** -text

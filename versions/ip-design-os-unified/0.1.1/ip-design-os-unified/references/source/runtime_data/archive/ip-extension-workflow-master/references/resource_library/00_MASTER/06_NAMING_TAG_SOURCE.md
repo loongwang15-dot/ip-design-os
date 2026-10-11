@@ -1,0 +1,44 @@
+# Naming / Tag / Source Rules
+
+Version: 1.1.0
+Status: LOCKED
+
+## Resource ID
+REG-SC-LS-001
+IND-CONSTRUCTION-001
+OCC-ELECTRICIAN-001
+RISK-FALL-001
+SCENE-SCAFFOLD-001
+PPE-SAFETY-BELT-001
+CULT-SC-LS-CLOTHING-001
+ASSET-CONSTRUCTION-001
+
+## File Name
+[ResourceID]_[ShortName]_[Version]
+
+禁止：final / new / latest / 最终版 / 新版
+
+## Controlled Tags
+REGION / INDUSTRY / OCCUPATION / RISK / SCENE / PPE / CULTURE / STYLE / USAGE / SOURCE
+
+AI可推荐标签，但核心标签必须来自受控词表。
+未知标签进入 TAG_REVIEW，不得静默新增。
+
+## Source Types
+OFFICIAL
+USER_PROVIDED
+PROJECT
+PUBLIC_RELIABLE
+INTERNAL
+AI_GENERATED
+UNKNOWN
+
+## Source Priority
+OFFICIAL
+> USER_PROVIDED / PROJECT
+> PUBLIC_RELIABLE
+> INTERNAL
+> AI_GENERATED
+> UNKNOWN
+
+来源优先级不是事实正确性的绝对替代；冲突时进入 SOURCE_CONFLICT。

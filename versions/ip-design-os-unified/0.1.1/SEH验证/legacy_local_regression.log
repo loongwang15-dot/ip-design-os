@@ -1,0 +1,23 @@
+test_cli_complete_checks_state_and_preserves_previous (test_runtime.RuntimeTests.test_cli_complete_checks_state_and_preserves_previous) ... ok
+test_cli_plan_does_not_overwrite (test_runtime.RuntimeTests.test_cli_plan_does_not_overwrite) ... ok
+test_comic_count_and_version_not_hardcoded (test_runtime.RuntimeTests.test_comic_count_and_version_not_hardcoded) ... ok
+test_cover_and_motion_confirmation_gates (test_runtime.RuntimeTests.test_cover_and_motion_confirmation_gates) ... ok
+test_discussion_does_not_produce (test_runtime.RuntimeTests.test_discussion_does_not_produce) ... ok
+test_duplicate_tasks_rejected (test_runtime.RuntimeTests.test_duplicate_tasks_rejected) ... ok
+test_gif_routes_are_distinct (test_runtime.RuntimeTests.test_gif_routes_are_distinct) ... ok
+test_matching_evidence_passes_without_claiming_visual_qa (test_runtime.RuntimeTests.test_matching_evidence_passes_without_claiming_visual_qa) ... ok
+test_missing_input_waits (test_runtime.RuntimeTests.test_missing_input_waits) ... ok
+test_missing_outputs_qa_acceptance_cannot_complete (test_runtime.RuntimeTests.test_missing_outputs_qa_acceptance_cannot_complete) ... ok
+test_nonexistent_input_file_waits (test_runtime.RuntimeTests.test_nonexistent_input_file_waits) ... ok
+test_old_master_version_rejected (test_runtime.RuntimeTests.test_old_master_version_rejected) ... ok
+test_output_change_invalidates_qa (test_runtime.RuntimeTests.test_output_change_invalidates_qa) ... ok
+test_p0_p1_rejected (test_runtime.RuntimeTests.test_p0_p1_rejected) ... ok
+test_removed_input_contract_still_blocks (test_runtime.RuntimeTests.test_removed_input_contract_still_blocks) ... ok
+test_required_text_qa_cannot_be_na (test_runtime.RuntimeTests.test_required_text_qa_cannot_be_na) ... ok
+test_unknown_and_archived_rejected (test_runtime.RuntimeTests.test_unknown_and_archived_rejected) ... ok
+test_user_acceptance_must_match_output (test_runtime.RuntimeTests.test_user_acceptance_must_match_output) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 1.166s
+
+OK

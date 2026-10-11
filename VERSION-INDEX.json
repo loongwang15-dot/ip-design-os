@@ -1,0 +1,13 @@
+{
+  "skills": [
+    {
+      "skill_id": "ip-design-os-unified",
+      "version": "0.1.1",
+      "methodology_version": "2.3.0",
+      "path": "versions/ip-design-os-unified/0.1.1",
+      "tag": "ip-design-os-unified-v0.1.1",
+      "status": "candidate-runtime-unverified",
+      "date": "2026-10-11"
+    }
+  ]
+}
