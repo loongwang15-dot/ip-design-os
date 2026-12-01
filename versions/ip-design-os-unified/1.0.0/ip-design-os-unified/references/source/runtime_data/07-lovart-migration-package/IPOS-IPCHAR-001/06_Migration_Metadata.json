@@ -1,0 +1,9 @@
+{
+  "skill_id": "IPOS-IPCHAR-001",
+  "canonical_source": "ip-character-definition.SKILL.txt",
+  "migration_target": "Lovart Custom Skill",
+  "migration_status": "LOVART-READY-CANDIDATE",
+  "requirement_coverage": "PENDING_FINAL_RUNTIME_VERIFICATION",
+  "qa_status": "BLOCKED_UNTIL_RUNTIME_VERIFICATION",
+  "platform_gap_policy": "UNSUPPORTED / PLATFORM GAP"
+}

@@ -2,23 +2,15 @@
 
 IP设计能力、专业资源及Skill版本管理仓库。
 
-## 当前归档版本
+## 版本索引
 
-| Skill | 打包版本 | Master方法论 | 状态 | 固定标签 |
-|---|---|---|---|---|
-| IP Design OS一体化Skill（去案例版） | 0.1.1 | 2.3.0 | 候选版，生产运行UNVERIFIED | ip-design-os-unified-v0.1.1 |
+| 版本 | 归档 | 说明 |
+|---|---|---|
+| 2.0.0 | [Codex Image 当前版](versions/ip-design-os-unified/2.0.0/) | 静态生图和改图走 Codex 内置 Image。候选版，实际运行待验证。 |
+| 1.0.0 | [视觉规范解绑过渡版](versions/ip-design-os-unified/1.0.0/) | 入口标记为 1.0.0，包内旧版本文件仍标记为 0.1.1。 |
+| 0.1.1 | [原始一体化候选版](versions/ip-design-os-unified/0.1.1/) | 含原有 SEH 验证与回滚说明，固定标签为 [ip-design-os-unified-v0.1.1](https://github.com/loongwang15-dot/ip-design-os/tree/ip-design-os-unified-v0.1.1)。 |
 
-- [Skill入口](versions/ip-design-os-unified/0.1.1/ip-design-os-unified/SKILL.md)
-- [完整能力、架构与工作流程说明](versions/ip-design-os-unified/0.1.1/Skill完整说明.md)
-- [SEH验证报告](versions/ip-design-os-unified/0.1.1/SEH验证报告.md)
-- [综合分析](versions/ip-design-os-unified/0.1.1/全部文件综合分析.md)
-- [需求追踪](versions/ip-design-os-unified/0.1.1/需求追踪.md)
-- [GitHub导入与回滚说明](versions/ip-design-os-unified/0.1.1/GITHUB-IMPORT.md)
-- [文件SHA-256清单](versions/ip-design-os-unified/0.1.1/repository-manifest.json)
-
-本版采用24项静态＋7项按需GIF，共31项物料；GIF不默认产出。
-§M仅保留通用条漫风格约束，角色锚点来自当前项目已确认资产。
-文件结构及有限局部回归已通过，真实Profile调用、完整R00–R11/Watchdog、真实生成及目标应用运行尚未验证。
+统一索引见 [VERSION-INDEX.json](VERSION-INDEX.json)。恢复任一版本时，打开对应目录，使用其中的包与校验清单。
 
 ## 既有资料
 
@@ -28,5 +20,5 @@ IP设计能力、专业资源及Skill版本管理仓库。
 ## 版本管理
 
 每次交付使用`versions/<skill-id>/<version>/`独立保存，并记录CHANGELOG、来源、验证证据及校验清单。
-固定标签指向该次归档提交；新变更采用新版本和新标签。
+使用版本目录和 Git 提交定位归档，已发布标签可用于恢复对应历史快照。
 归档上传与目标应用安装分别记录，版本号不代表生产认证通过。

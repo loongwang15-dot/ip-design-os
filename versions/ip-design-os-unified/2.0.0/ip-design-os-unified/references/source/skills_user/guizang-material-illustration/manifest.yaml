@@ -1,0 +1,13 @@
+skill_id: skill.guizang-illustration.v1
+name: guizang-material-illustration
+version: 0.1.0
+category: illustration
+author: op7418 (upstream)
+status: registered
+description: 生成归藏材质插画：带中文标签、有空间关系、有图标隐喻、能解释内容的配图资产
+dependencies:
+  - image_gen
+  - doubao-creative-design
+locked_styles:
+  - guizang-3d-diorama
+default_ratio: 16:9

@@ -1,0 +1,6 @@
+skill_id: ip-design-os-unified
+name: IP Design OS · Codex 版
+version: 2.0.0
+status: candidate-runtime-unverified
+dependencies:
+  - codex-builtin-image-for-raster

@@ -1,0 +1,8 @@
+skill_id: ip-design-os-unified
+name: IP Design OS 一体化Skill（去案例版）
+version: 0.1.1
+status: candidate-runtime-unverified
+dependencies:
+  - image-video-tools
+  - active-resource-pack
+  - qa-file-tools

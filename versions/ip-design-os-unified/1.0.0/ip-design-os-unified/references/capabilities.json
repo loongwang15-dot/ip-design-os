@@ -1,0 +1,228 @@
+{
+  "character": {
+    "definition": "references/source/skills_user/ip-character-definition/module.md",
+    "required_inputs": [
+      "project_facts"
+    ],
+    "one_of_inputs": [
+      "reference_image",
+      "existing_setting"
+    ],
+    "defaults": {},
+    "extra_gates": []
+  },
+  "three-view": {
+    "definition": "references/source/skills_user/ip-design-os-master/extensions/EXT-THREEVIEW.md",
+    "required_inputs": [
+      "ip_master",
+      "reference_image"
+    ],
+    "one_of_inputs": [],
+    "defaults": {},
+    "extra_gates": []
+  },
+  "color": {
+    "definition": "references/source/skills_user/ip-design-os-master/extensions/EXT-COLOR.md",
+    "required_inputs": [
+      "reference_image"
+    ],
+    "one_of_inputs": [],
+    "defaults": {},
+    "extra_gates": []
+  },
+  "side-character": {
+    "definition": "references/source/skills_user/ip-design-os-master/extensions/EXT-SIDE-CHARACTER.md",
+    "required_inputs": [
+      "ip_master",
+      "brief"
+    ],
+    "one_of_inputs": [],
+    "defaults": {},
+    "extra_gates": []
+  },
+  "workwear": {
+    "definition": "references/source/skills_user/ip-design-os-master/extensions/EXT-WORKWEAR.md",
+    "required_inputs": [
+      "ip_master",
+      "reference_image",
+      "industry",
+      "knowledge_brief"
+    ],
+    "one_of_inputs": [],
+    "defaults": {},
+    "extra_gates": []
+  },
+  "poster": {
+    "definition": "references/source/skills_user/ip-design-os-master/extensions/EXT-POSTER.md",
+    "required_inputs": [
+      "ip_master",
+      "brief"
+    ],
+    "one_of_inputs": [],
+    "defaults": {},
+    "extra_gates": []
+  },
+  "static-emoji": {
+    "definition": "references/source/skills_user/ipos-static-emoji/module.md",
+    "required_inputs": [
+      "ip_master",
+      "reference_image"
+    ],
+    "one_of_inputs": [],
+    "defaults": {
+      "count": 8,
+      "ratio": "1:1",
+      "format": "PNG",
+      "background": "transparent"
+    },
+    "extra_gates": []
+  },
+  "comic": {
+    "definition": "references/source/skills_user/ipos-comic/module.md",
+    "required_inputs": [
+      "ip_master"
+    ],
+    "one_of_inputs": [
+      "script",
+      "story",
+      "theme"
+    ],
+    "defaults": {},
+    "extra_gates": []
+  },
+  "ip-gif": {
+    "definition": "references/source/skills_user/ip-sticker-gif-batch/module.md",
+    "required_inputs": [
+      "ip_master",
+      "static_stickers"
+    ],
+    "one_of_inputs": [],
+    "defaults": {},
+    "extra_gates": [
+      "motion_confirmation"
+    ]
+  },
+  "meme-pack": {
+    "definition": "references/source/skills_user/generate-meme-gif-pack/module.md",
+    "required_inputs": [],
+    "one_of_inputs": [
+      "reference_image",
+      "text_concept"
+    ],
+    "defaults": {
+      "count": 16,
+      "format": "GIF"
+    },
+    "extra_gates": []
+  },
+  "photo-stickers": {
+    "definition": "references/source/skills_user/gif-sticker-maker/module.md",
+    "required_inputs": [
+      "reference_image"
+    ],
+    "one_of_inputs": [],
+    "defaults": {
+      "count": 4,
+      "format": "GIF"
+    },
+    "extra_gates": []
+  },
+  "illustration": {
+    "definition": "references/source/skills_user/guizang-material-illustration/module.md",
+    "required_inputs": [
+      "brief"
+    ],
+    "one_of_inputs": [],
+    "defaults": {},
+    "extra_gates": []
+  },
+  "design-image": {
+    "definition": "references/source/skills_user/design-image-studio/module.md",
+    "required_inputs": [
+      "brief"
+    ],
+    "one_of_inputs": [],
+    "defaults": {},
+    "extra_gates": []
+  },
+  "photo-editorial": {
+    "definition": "references/source/skills_user/photo-abstract-editorial/module.md",
+    "required_inputs": [
+      "reference_image"
+    ],
+    "one_of_inputs": [],
+    "defaults": {},
+    "extra_gates": []
+  },
+  "report": {
+    "definition": "references/source/skills_user/ip-visual-report-curation/module.md",
+    "required_inputs": [
+      "ip_master",
+      "assets"
+    ],
+    "one_of_inputs": [],
+    "defaults": {
+      "ratio": "16:9",
+      "width": 1920,
+      "height": 1080
+    },
+    "extra_gates": [
+      "cover_confirmation"
+    ]
+  },
+  "visual-rules": {
+    "definition": "references/source/skills_user/ipos-visual-design-standard/module.md",
+    "required_inputs": [
+      "ip_master"
+    ],
+    "one_of_inputs": [],
+    "defaults": {},
+    "extra_gates": []
+  },
+  "resource-pack": {
+    "definition": "references/source/skills_user/wip-resource-library/module.md",
+    "required_inputs": [
+      "brief"
+    ],
+    "one_of_inputs": [],
+    "defaults": {},
+    "extra_gates": []
+  },
+  "asset-ops": {
+    "definition": "references/source/skills_user/ip-design-os-master/extensions/EXT-ASSET-INTERFACE.md",
+    "required_inputs": [
+      "assets"
+    ],
+    "one_of_inputs": [],
+    "defaults": {},
+    "extra_gates": []
+  },
+  "text-qa": {
+    "definition": "references/source/skills_user/ip-design-os-master/extensions/EXT-TEXTQA.md",
+    "required_inputs": [
+      "assets",
+      "exact_text"
+    ],
+    "one_of_inputs": [],
+    "defaults": {},
+    "extra_gates": []
+  },
+  "knowledge": {
+    "definition": "references/source/skills_user/seh-knowledge-hub/module.md",
+    "required_inputs": [
+      "brief"
+    ],
+    "one_of_inputs": [],
+    "defaults": {},
+    "extra_gates": []
+  },
+  "skill-engineering": {
+    "definition": "references/source/skills_user/seh-skill-manager/module.md",
+    "required_inputs": [
+      "target_skill"
+    ],
+    "one_of_inputs": [],
+    "defaults": {},
+    "extra_gates": []
+  }
+}

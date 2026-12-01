@@ -7,7 +7,27 @@
       "path": "versions/ip-design-os-unified/0.1.1",
       "tag": "ip-design-os-unified-v0.1.1",
       "status": "candidate-runtime-unverified",
-      "date": "2026-10-11"
+      "date": "2026-10-11",
+      "archive_role": "historical"
+    },
+    {
+      "skill_id": "ip-design-os-unified",
+      "version": "1.0.0",
+      "methodology_version": "2.3.0",
+      "path": "versions/ip-design-os-unified/1.0.0",
+      "status": "candidate-runtime-unverified",
+      "date": "2026-12-01",
+      "archive_role": "historical",
+      "legacy_package_version": "0.1.1"
+    },
+    {
+      "skill_id": "ip-design-os-unified",
+      "version": "2.0.0",
+      "methodology_version": "2.3.0",
+      "path": "versions/ip-design-os-unified/2.0.0",
+      "status": "candidate-runtime-unverified",
+      "date": "2026-12-01",
+      "archive_role": "current"
     }
   ]
 }

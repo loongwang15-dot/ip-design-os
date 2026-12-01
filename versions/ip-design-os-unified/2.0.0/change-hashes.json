@@ -1,0 +1,50 @@
+{
+  "CHANGELOG.md": {
+    "before": "b316858043a3696219e7417209a3c1178d5d1cb6517b3dfa1cb8fb5a87a738d9",
+    "after": "614a76775771e8114f6c2084eca7a6223d6d38695656037bc65290a9229ab401"
+  },
+  "README.md": {
+    "before": "912fda754af844b094345d88b2e20943d33ebaed2ef1694de68b5efbfd6c63d9",
+    "after": "a51deb39ece715e7bb27a4dd814c99b5b18187e02a058d2cb7c49a8c68c07011"
+  },
+  "SKILL.md": {
+    "before": "9ef831289ee849008fc7a9a4a8e9dc1cd6aaefd8fdac6c0a6b56e3d2733bf42c",
+    "after": "ccc6b436c782c3dbf9b5c01e4511ded6578b74d78ba90c448f2dd03b655d4b7f"
+  },
+  "VERSION": {
+    "before": "f21dcc10f28ea1ede5510b510904990584f28bd9744914fa4cb7a4811fd458f8",
+    "after": "efdfae9d0dc9b09f9524df6c401bf7143a882469c6243bfbcb0bbeaefe9aa3c1"
+  },
+  "manifest.json": {
+    "before": "9c8d9659aa9b8eea469bb689e7496a05d4514811bbdccd150c2095f601607b21",
+    "after": "8468834d48cecf077e9d5aea01097c9474466ad29abbf2b628bb7c6cfeccd351"
+  },
+  "manifest.yaml": {
+    "before": "2cf76679fbded6232200527119d6abb351695b84a90ccbd15f7eed6885dba274",
+    "after": "1ed3a7c6f789a62ba20cc20941e39973625cbc037d2d752a27159eb807f82bcc"
+  },
+  "references/active-capabilities.md": {
+    "before": "10e0658b08375af72be596ee83bb187ce7dc271a5638ed8a9da307ea0dbd837e",
+    "after": "a5ea2b4dd8e8b9e28aa1c419ea7438018f257c4a674692e820e895f66f3f2f40"
+  },
+  "references/codex-image.md": {
+    "before": null,
+    "after": "7c4e20b99d068266457f9a868dde02a2b6ab0ce688d04438e9576a684e5146d9"
+  },
+  "references/current-master.md": {
+    "before": "58b4d7ec10ba6c8152a3fe020b43a1f2d392f221b4ccff2300d7e6c23bb983df",
+    "after": "25d9afc2c7a689f7c507defca97f182b2248e43f2b85943b5ee18e034e49dece"
+  },
+  "references/material-matrix.json": {
+    "before": "30c13bc32af8e921cfe5eebb8263c8214d4eb5776cc712bfe3cacce56656184e",
+    "after": "95c726454fbdeb6ec0ee78b17af942621e497eafbbfff568aec8653ee33eb9be"
+  },
+  "references/version-adapter.md": {
+    "before": "8049a510ebca1ca68879621d4f92044033ff9024b653dd3ea48158ab4d20418f",
+    "after": "6a4f98a27aafe368edb4369ef9d61dd033f1c5508793062281f9d405c4dfa197"
+  },
+  "workflow/contract.md": {
+    "before": "7f57384ba42c5b36b3fe199d4689134306868e3a7a53342965439e93fe832135",
+    "after": "b090e085489547ba69c1d83687d7a5b5d6824a4095b58b0e3185b2b289229340"
+  }
+}

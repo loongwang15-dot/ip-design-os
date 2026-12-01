@@ -1,0 +1,13 @@
+{
+  "skill_id": "ip-design-os-unified",
+  "name": "IP Design OS · Codex 版",
+  "version": "2.0.0",
+  "category": "ip-design-production",
+  "status": "candidate-runtime-unverified",
+  "dependencies": [
+    "codex-builtin-image-for-raster"
+  ],
+  "methodology_version": "2.3.0",
+  "created": "2026-10-11",
+  "updated": "2026-12-01"
+}

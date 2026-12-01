@@ -1,0 +1,1745 @@
+{
+  "version": "0.1.1",
+  "methodology_version": "2.3.0",
+  "date": "2026-10-11",
+  "authorization": "User requested removal of case descriptions; clarified that named anchors are examples, not preset capability.",
+  "original_inputs_modified": false,
+  "excluded_files_count": 33,
+  "modified_text_files_count": 90,
+  "files": [
+    {
+      "path": "references/canonical/Lovart-v2.3.0.txt",
+      "source_sha256": "37690bf62830902ae2c6e79968a925660234a001c87e03ed0052589fe9151356",
+      "current_sha256": "b63ebd96d8c2e865d093465d976b2b12c1f032e873817a1ff4c10ab218ef3e9a",
+      "changed": true
+    },
+    {
+      "path": "references/capabilities.json",
+      "source_sha256": "2bafa88862d201aebbe1799bfa0b86b1901d78dc662210033b07cae30b1b50c5",
+      "current_sha256": "2bafa88862d201aebbe1799bfa0b86b1901d78dc662210033b07cae30b1b50c5",
+      "changed": false
+    },
+    {
+      "path": "references/capability-map.md",
+      "source_sha256": "e8f04360f4413fdf1250b62a3fb55fc457ad6cd2c92e29ee7510213388ac8d77",
+      "current_sha256": "06e120dfaf5dcbff5a4572e6ddce0602c241d272a33e07e6e1ea45aefa71974c",
+      "changed": true
+    },
+    {
+      "path": "references/change-record.md",
+      "source_sha256": "fc5e0938a1b60ec25c268b738b9a9e4a67bc25eccf25908854189c0ce9ef7b67",
+      "current_sha256": "fc5e0938a1b60ec25c268b738b9a9e4a67bc25eccf25908854189c0ce9ef7b67",
+      "changed": false
+    },
+    {
+      "path": "references/integration-contract.md",
+      "source_sha256": "a085463fa6222ec9afcfac8e276836550dd6f1cc18559e3d16f72fe281734f52",
+      "current_sha256": "a085463fa6222ec9afcfac8e276836550dd6f1cc18559e3d16f72fe281734f52",
+      "changed": false
+    },
+    {
+      "path": "references/platform-adapter.md",
+      "source_sha256": "6fd9b56846491e6dfd0f6d33083f0de9751284079a6cd9386b2fc6781b3447f4",
+      "current_sha256": "6fd9b56846491e6dfd0f6d33083f0de9751284079a6cd9386b2fc6781b3447f4",
+      "changed": false
+    },
+    {
+      "path": "references/runtime-contract.md",
+      "source_sha256": "a4ee21907ac310a4d02fc71a36f8dfd4f7e258c05ab9e962833c5a2ccc614ef6",
+      "current_sha256": "86a3cd169c03cfa0ff7734f703dc8e0d5bec58db62abf75585a371bc2ece2b10",
+      "changed": true
+    },
+    {
+      "path": "references/source/runtime_data/01-canonical-source/IPOS-ASSET-001/Asset_Interface_SKILL.md",
+      "source_sha256": "4b524971bc4c79b9d97cc048648a405e1e14a0f9f67bc4c21bc6fb85d5415d68",
+      "current_sha256": "4b524971bc4c79b9d97cc048648a405e1e14a0f9f67bc4c21bc6fb85d5415d68",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/01-canonical-source/IPOS-COLOR-001/color-system.SKILL.md",
+      "source_sha256": "784eaf5d5c69be9b080a634916523f7379709acd023f534c3c79f94d7dc1ed16",
+      "current_sha256": "784eaf5d5c69be9b080a634916523f7379709acd023f534c3c79f94d7dc1ed16",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/01-canonical-source/IPOS-COMIC-001/Comic_Strip_Design_Workflow_Skill_v2.0.txt",
+      "source_sha256": "51dd23812a0bae269349781c2807df935d4a07c0541971a1337d7038872f4913",
+      "current_sha256": "a79b2248b5cd08e8b63464ac761fbf7db5b0d1a63efa329f923c345cf564c8ce",
+      "changed": true
+    },
+    {
+      "path": "references/source/runtime_data/01-canonical-source/IPOS-DYNAMIC-GIF-001/Dynamic_Sticker_Animation_Skill.skill.md",
+      "source_sha256": "654fb28e1b005a2266ad9f3e4ea504c2f3e6793ad6f1a42b6620ba158f012769",
+      "current_sha256": "654fb28e1b005a2266ad9f3e4ea504c2f3e6793ad6f1a42b6620ba158f012769",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/01-canonical-source/IPOS-IPCHAR-001/ip-character-definition.SKILL.txt",
+      "source_sha256": "0344ce36e9005fcb4730c36addcebb31eb87aff8dcdb8dbbc8699f237da02874",
+      "current_sha256": "8f479688f7ffd18cec5d0984c60442616ab618a7f082a5af306778f48981e9c6",
+      "changed": true
+    },
+    {
+      "path": "references/source/runtime_data/01-canonical-source/IPOS-MASTER-001/IP_Design_OS_Master_Skill_v1.0.txt",
+      "source_sha256": "75fa2461285e60fb1b329fd8c2b37734aed298f98329efce8b615fc18adab790",
+      "current_sha256": "6d0a7983c1f980180a90a44c60aebd3be3583a0c812cdb8af54eac8248d88997",
+      "changed": true
+    },
+    {
+      "path": "references/source/runtime_data/01-canonical-source/IPOS-POSTER-001/IP_Poster_Design_Skill_v1.0.skill.md",
+      "source_sha256": "fe7944fec8764747012b1a34daa41b293d6ac14087ff6828dbf42a2b4182eb6b",
+      "current_sha256": "fe7944fec8764747012b1a34daa41b293d6ac14087ff6828dbf42a2b4182eb6b",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/01-canonical-source/IPOS-STATIC-EMOJI-001/Basic_IP_Expression_Sticker_Skill_v1.1.txt",
+      "source_sha256": "0bfaa9629c082eb374b7501b604fa1b6c9ce69fb22e8e6f0797a5dcae71cbd18",
+      "current_sha256": "9db4c73aaf6bfd0057a145f64f4d0a646e20b61a9c5f1bcf67458a39abcbceeb",
+      "changed": true
+    },
+    {
+      "path": "references/source/runtime_data/01-canonical-source/IPOS-SUPPORT-001/side_character_design.skill.md",
+      "source_sha256": "304e6df43a4e6ce9bf5a77fb89a8cbc5a938265344118119f1fa25830b196b38",
+      "current_sha256": "304e6df43a4e6ce9bf5a77fb89a8cbc5a938265344118119f1fa25830b196b38",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/01-canonical-source/IPOS-TEXTQA-001/Text_QA_Skill_SKILL.md",
+      "source_sha256": "47dd81486edbbd3f6674ff105721362f618d699827fa1f5100983c266e5452ec",
+      "current_sha256": "47dd81486edbbd3f6674ff105721362f618d699827fa1f5100983c266e5452ec",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/01-canonical-source/IPOS-THREEVIEW-001/IP_Three_View_Extension_SKILL.md",
+      "source_sha256": "3a8f2fabfeaec2dee6dac7676ab63f39789ee9cd9120cb82e15e81e2c2d5d8b7",
+      "current_sha256": "3a8f2fabfeaec2dee6dac7676ab63f39789ee9cd9120cb82e15e81e2c2d5d8b7",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/01-canonical-source/IPOS-VISUAL-001/IP视觉设计规范Skill_V1.0.0.txt",
+      "source_sha256": "feb849e6e1d3933c2d3857ada8846707d6e51f9b0a3e9f55c50bd09de3af669a",
+      "current_sha256": "8987d6c82ff1b8538845f521cd182e5259a751d5a9595fa1a1d735513f016d34",
+      "changed": true
+    },
+    {
+      "path": "references/source/runtime_data/01-canonical-source/IPOS-WORKWEAR-001/occupational-clothing-asset-skill.SKILL.md",
+      "source_sha256": "caec57da822f8cceb6e9f3ea735bef9463501a979bcd40bb054abc612ff0d80e",
+      "current_sha256": "caec57da822f8cceb6e9f3ea735bef9463501a979bcd40bb054abc612ff0d80e",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/01-canonical-source/SEH-KH-001/AI设计工作知识中枢_v1.0.txt",
+      "source_sha256": "8ccb6af2ec57c9cc33674524544283b99102c067274ebf3fa83661a34613e3c2",
+      "current_sha256": "16c1d0fa2131a7276b6ac34810e02cede36ce57ae0d57831ccf52e8965dc51c2",
+      "changed": true
+    },
+    {
+      "path": "references/source/runtime_data/01-canonical-source/WIP-RESOURCE-001/00_MASTER/00_SKILL_IDENTITY.md",
+      "source_sha256": "3f6ff3f06bd05e1b6c7ed47b53e54fdf3585a2b98f8682299d1f3cf3b697adf7",
+      "current_sha256": "3f6ff3f06bd05e1b6c7ed47b53e54fdf3585a2b98f8682299d1f3cf3b697adf7",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/01-canonical-source/WIP-RESOURCE-001/00_MASTER/01_SKILL_TRIGGER.md",
+      "source_sha256": "911a8e8a444ff4f563c7ea3455314f0ed8f1185c75e33cd63d1af54671d3c4cc",
+      "current_sha256": "911a8e8a444ff4f563c7ea3455314f0ed8f1185c75e33cd63d1af54671d3c4cc",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/01-canonical-source/WIP-RESOURCE-001/00_MASTER/02_INPUT_SCHEMA.md",
+      "source_sha256": "9f0881d3abe8024d625d6ddc17035ba9dfa4530415eaa05aed64b92b55c17bbe",
+      "current_sha256": "9f0881d3abe8024d625d6ddc17035ba9dfa4530415eaa05aed64b92b55c17bbe",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/01-canonical-source/WIP-RESOURCE-001/00_MASTER/03_WORKFLOW.md",
+      "source_sha256": "fa07b135645dba19221f5d4382a0c354253c9eb558a3d6f44379ef802c2c352c",
+      "current_sha256": "fa07b135645dba19221f5d4382a0c354253c9eb558a3d6f44379ef802c2c352c",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/01-canonical-source/WIP-RESOURCE-001/00_MASTER/04_STATE_LOCK_RUNTIME.md",
+      "source_sha256": "230134139bff5a745c76602cf0578d22ad3bb024d2cb0293d1931d7c690fe365",
+      "current_sha256": "230134139bff5a745c76602cf0578d22ad3bb024d2cb0293d1931d7c690fe365",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/01-canonical-source/WIP-RESOURCE-001/00_MASTER/05_RESOURCE_SCHEMA.md",
+      "source_sha256": "d44ed55cfa8a63d276e7f281bc6719fc2e0424479af4397e70a8083a82a021a6",
+      "current_sha256": "d44ed55cfa8a63d276e7f281bc6719fc2e0424479af4397e70a8083a82a021a6",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/01-canonical-source/WIP-RESOURCE-001/00_MASTER/06_NAMING_TAG_SOURCE.md",
+      "source_sha256": "02d30b2707c622f5c1e186459be181dd597fa58ea411758a622ba4ba71c956d2",
+      "current_sha256": "02d30b2707c622f5c1e186459be181dd597fa58ea411758a622ba4ba71c956d2",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/01-canonical-source/WIP-RESOURCE-001/00_MASTER/07_QA_RULE.md",
+      "source_sha256": "25b26d5cf09a88d47e5c19c8a210e8a09f8795d5ec51ca0a21c10cf887c6808d",
+      "current_sha256": "25b26d5cf09a88d47e5c19c8a210e8a09f8795d5ec51ca0a21c10cf887c6808d",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/01-canonical-source/WIP-RESOURCE-001/00_MASTER/08_PACK_PROTOCOL.md",
+      "source_sha256": "aa18ee8237131cb2383184af94e015b47bb5b2d1c4a362eca23e442a9887441b",
+      "current_sha256": "aa18ee8237131cb2383184af94e015b47bb5b2d1c4a362eca23e442a9887441b",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/01-canonical-source/WIP-RESOURCE-001/00_MASTER/09_ITERATION_VERSION.md",
+      "source_sha256": "2169f30b96517299ac2007c7ffd47dd866c0b9896f3ad9a45844cfa57cce0867",
+      "current_sha256": "2169f30b96517299ac2007c7ffd47dd866c0b9896f3ad9a45844cfa57cce0867",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/01-canonical-source/WIP-RESOURCE-001/00_MASTER/10_MASTER_SKILL.md",
+      "source_sha256": "8f28afdbc718e7e32d286f735f053585e4d156e3105bd88159c0809a710cb346",
+      "current_sha256": "8f28afdbc718e7e32d286f735f053585e4d156e3105bd88159c0809a710cb346",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/01-canonical-source/WIP-RESOURCE-001/README.md",
+      "source_sha256": "0a675c70d6af7d1cbd2b1c25365d4790b6e0dddf97309db0571af2146ffd28f4",
+      "current_sha256": "0a675c70d6af7d1cbd2b1c25365d4790b6e0dddf97309db0571af2146ffd28f4",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/02-registry/Skill_Registry_v1.0.csv",
+      "source_sha256": "2ff7722ec3fee0e7b31017780c7a5ea9748ed01a18e7b1e3739c521321af687a",
+      "current_sha256": "2ff7722ec3fee0e7b31017780c7a5ea9748ed01a18e7b1e3739c521321af687a",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/02-registry/Skill_Registry_v1.0.md",
+      "source_sha256": "3c2a15bda75ea05a63d65f1cf5030336964f36fb824500d0852a73b380f15d89",
+      "current_sha256": "3c2a15bda75ea05a63d65f1cf5030336964f36fb824500d0852a73b380f15d89",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/03-requirement-baseline/IPOS-ASSET-001/BLOCKED_REQUIREMENT_BASELINE.md",
+      "source_sha256": "7c1f5abf2ada2b11b7ab39713a2406821878beb4bde2c485bfe72b91a1367739",
+      "current_sha256": "8d4735efb38c63cf550c3fe8b4796b292034b29a5a1f25b1a4d57cbf1236dece",
+      "changed": true
+    },
+    {
+      "path": "references/source/runtime_data/03-requirement-baseline/IPOS-COLOR-001/BLOCKED_REQUIREMENT_BASELINE.md",
+      "source_sha256": "496e088ba33cd1e1b7cc817705265d5c8f4817fa5860043bf518fb9dac047343",
+      "current_sha256": "8aa87b88225eaed6654d256bc1d7df1d31fd1e26646053dde0c85793218c4798",
+      "changed": true
+    },
+    {
+      "path": "references/source/runtime_data/03-requirement-baseline/IPOS-COMIC-001/Requirement_Baseline.md",
+      "source_sha256": "b8af4a670089fb20e91e4d1b2f5858e785fcec03c0b9fab86a1156b8c771c755",
+      "current_sha256": "b8af4a670089fb20e91e4d1b2f5858e785fcec03c0b9fab86a1156b8c771c755",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/03-requirement-baseline/IPOS-DYNAMIC-GIF-001/BLOCKED_REQUIREMENT_BASELINE.md",
+      "source_sha256": "698e5e649d4ee5a24d10d6342809db30618c62e8a8634640b352f17499a21f1c",
+      "current_sha256": "f014f6bfcccc4539e4a173562e1d60f729800de9658f6c7b62cab3ecc3c0126c",
+      "changed": true
+    },
+    {
+      "path": "references/source/runtime_data/03-requirement-baseline/IPOS-IPCHAR-001/Requirement_Baseline.md",
+      "source_sha256": "765714679c86f78c14a9d27d3c433bb593f1a446bd06a822546e2dc040a24391",
+      "current_sha256": "765714679c86f78c14a9d27d3c433bb593f1a446bd06a822546e2dc040a24391",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/03-requirement-baseline/IPOS-MASTER-001/Requirement_Baseline.md",
+      "source_sha256": "ad339405efbaed6b6857de9f99ac06247378ee3c2b0c6672197235e789ebf943",
+      "current_sha256": "ad339405efbaed6b6857de9f99ac06247378ee3c2b0c6672197235e789ebf943",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/03-requirement-baseline/IPOS-POSTER-001/BLOCKED_REQUIREMENT_BASELINE.md",
+      "source_sha256": "807a0cae2437db8b10e5cf5f6d3178db39a1c6d37d71471b1bd0c809d3f8ad4d",
+      "current_sha256": "e6af6288670fbae8aed7ba4bfaabbdacc99ad823d1dec0f3239cd7c659fa2458",
+      "changed": true
+    },
+    {
+      "path": "references/source/runtime_data/03-requirement-baseline/IPOS-QA-001/BLOCKED_REQUIREMENT_BASELINE.md",
+      "source_sha256": "283c55374569a4283c9ea01ba6827a0776e9b40c33f3bf8685a4159953d381c7",
+      "current_sha256": "283c55374569a4283c9ea01ba6827a0776e9b40c33f3bf8685a4159953d381c7",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/03-requirement-baseline/IPOS-STATIC-EMOJI-001/Requirement_Baseline.md",
+      "source_sha256": "48f372df53c03a37ea8e46944b8d80aad681b3132bbd31680a89bd2f96aaaea7",
+      "current_sha256": "48f372df53c03a37ea8e46944b8d80aad681b3132bbd31680a89bd2f96aaaea7",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/03-requirement-baseline/IPOS-SUPPORT-001/BLOCKED_REQUIREMENT_BASELINE.md",
+      "source_sha256": "f2a8141cf3b9e68afb62c96e0dd46a31e7c5d6299dfd7dab7913db5b3eb705ef",
+      "current_sha256": "4f399d9947a87b3945abc82dde6db292c3a2dc2c4cc32212b318cd32f005c66a",
+      "changed": true
+    },
+    {
+      "path": "references/source/runtime_data/03-requirement-baseline/IPOS-TEXTQA-001/BLOCKED_REQUIREMENT_BASELINE.md",
+      "source_sha256": "1f54bfc3a6046f307e90c20f790fa3abf1ffdccab1ffd9680f7301c6708a0d70",
+      "current_sha256": "e090ac3655ff71012e9610c1d5c199aef8a9cc5727ff9e6566c897fe2b8eef08",
+      "changed": true
+    },
+    {
+      "path": "references/source/runtime_data/03-requirement-baseline/IPOS-THREEVIEW-001/BLOCKED_REQUIREMENT_BASELINE.md",
+      "source_sha256": "a7834d3bfa1b2923f9255e4bb34f40fc19bf6ef82cf535b3b1f21a83cfeaa8b9",
+      "current_sha256": "4f25ad374f95e81ac6f2d4f400227a3a98d9c37dde5a2cdef99ea94923161997",
+      "changed": true
+    },
+    {
+      "path": "references/source/runtime_data/03-requirement-baseline/IPOS-VISUAL-001/Requirement_Baseline.md",
+      "source_sha256": "cea9c1acb10396aad75d7a46100e5690cdd217c26cc7652f4b5a003fede10b21",
+      "current_sha256": "cea9c1acb10396aad75d7a46100e5690cdd217c26cc7652f4b5a003fede10b21",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/03-requirement-baseline/IPOS-WORKWEAR-001/BLOCKED_REQUIREMENT_BASELINE.md",
+      "source_sha256": "cf756a7ea9a398c83fa3437910b3def83a2d11c798cac7ad0cf0101aaad4d68b",
+      "current_sha256": "03de4828988b0edc35491ea126e44ac03e73e969811c4c86f46fa89cbb82e618",
+      "changed": true
+    },
+    {
+      "path": "references/source/runtime_data/03-requirement-baseline/SEH-KH-001/Requirement_Baseline.md",
+      "source_sha256": "492a18878d6e43fa86cb73d74d587c78a3f754bac987ad800bba0f66b7cc0248",
+      "current_sha256": "492a18878d6e43fa86cb73d74d587c78a3f754bac987ad800bba0f66b7cc0248",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/03-requirement-baseline/WIP-RESOURCE-001/BLOCKED_REQUIREMENT_BASELINE.md",
+      "source_sha256": "c2312b551897127971c88308febc4aca8c1e1733a0ac67f1e582ecb7f4f9cc59",
+      "current_sha256": "e5db478ab2dffaaf94acd34bbcab186a9c4c1d4b0268f616dcd2ee79cee66bbe",
+      "changed": true
+    },
+    {
+      "path": "references/source/runtime_data/04-dependency-graph/DEPENDENCY_GRAPH.md",
+      "source_sha256": "262c9d7a0cbc15cde2202031fbe4fab39303bf80178096ef68e073a01d9ebd08",
+      "current_sha256": "262c9d7a0cbc15cde2202031fbe4fab39303bf80178096ef68e073a01d9ebd08",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/05-full-fidelity-audit/FULL_FIDELITY_AUDIT.md",
+      "source_sha256": "d67251ad8f763b24bb3ed0e7d9fa21f03111a9c158c9ae85f73363fe11803fab",
+      "current_sha256": "ebf650b21a047eb6211d995f8074e698c7da544dc0bf4f7ccaf12d466f042685",
+      "changed": true
+    },
+    {
+      "path": "references/source/runtime_data/06-runtime-test-suite/IPOS-ASSET-001/Runtime_Test_Suite_BLOCKED.md",
+      "source_sha256": "2caf9740e40d707603d231437cdf0d42ec803bd538e6e30a3e4e79e04c1d54a4",
+      "current_sha256": "42c31729e01e86d2ac05245e0beab1a26b1afffcb6c65544741a35047f4c3049",
+      "changed": true
+    },
+    {
+      "path": "references/source/runtime_data/06-runtime-test-suite/IPOS-COLOR-001/Runtime_Test_Suite_BLOCKED.md",
+      "source_sha256": "e354cb09a2ffb2ce9b784676f4052837727a9d97aa437db06822e51fc50001f1",
+      "current_sha256": "12b250cd67f55dd6476bee35c363f9f789950bf087e9c698faf3a5909d10ea2a",
+      "changed": true
+    },
+    {
+      "path": "references/source/runtime_data/06-runtime-test-suite/IPOS-COMIC-001/Runtime_Test_Suite.md",
+      "source_sha256": "828fc99c9e43ec962684e3e581f10d997a52226492bc3d2a882d4000f324eb5e",
+      "current_sha256": "828fc99c9e43ec962684e3e581f10d997a52226492bc3d2a882d4000f324eb5e",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/06-runtime-test-suite/IPOS-DYNAMIC-GIF-001/Runtime_Test_Suite_BLOCKED.md",
+      "source_sha256": "f8e5659dea6b80310b2e7cb71389b73cecf226b57026bd14a0cb3cd600c6c492",
+      "current_sha256": "6c65aee1212c24cc40dbdee7350cbf20741453f9949409e1864e923210ba15a5",
+      "changed": true
+    },
+    {
+      "path": "references/source/runtime_data/06-runtime-test-suite/IPOS-IPCHAR-001/Runtime_Test_Suite.md",
+      "source_sha256": "36dddc18c0e2e3d1e26b0e9913dc212babc376576e19dd4ae0573fe6f826a5f5",
+      "current_sha256": "36dddc18c0e2e3d1e26b0e9913dc212babc376576e19dd4ae0573fe6f826a5f5",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/06-runtime-test-suite/IPOS-MASTER-001/Runtime_Test_Suite.md",
+      "source_sha256": "aa5c757eef78c8419e98789ef30eb104f6157c965042821c359e9ccd405affd6",
+      "current_sha256": "aa5c757eef78c8419e98789ef30eb104f6157c965042821c359e9ccd405affd6",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/06-runtime-test-suite/IPOS-POSTER-001/Runtime_Test_Suite_BLOCKED.md",
+      "source_sha256": "4c675c531667451bdd28536de3fb95bb241a0600302af42e123e9419ef355253",
+      "current_sha256": "243a0b8b76a3f5a17f6220a16d3e05b39c2a024f8c5dbec2abb1b8e777b1ffac",
+      "changed": true
+    },
+    {
+      "path": "references/source/runtime_data/06-runtime-test-suite/IPOS-QA-001/Runtime_Test_Suite_BLOCKED.md",
+      "source_sha256": "fbe84711af09c0c9e71e857a7eb262b3d7f39d7e558a68ba990a0d3938337206",
+      "current_sha256": "fbe84711af09c0c9e71e857a7eb262b3d7f39d7e558a68ba990a0d3938337206",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/06-runtime-test-suite/IPOS-STATIC-EMOJI-001/Runtime_Test_Suite.md",
+      "source_sha256": "2e6b365cb13b20548b2cc343d40e24e167893ccee9d5c10899de0a4b2a76bb84",
+      "current_sha256": "2e6b365cb13b20548b2cc343d40e24e167893ccee9d5c10899de0a4b2a76bb84",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/06-runtime-test-suite/IPOS-SUPPORT-001/Runtime_Test_Suite_BLOCKED.md",
+      "source_sha256": "6bd759b39075fb67871f90bfc3533baebf430b21dba73e1fa020de69a36e6cf6",
+      "current_sha256": "34458c2ef5cd8c7d5f7c66eb99ea72787de7598ef7b91b6dea5eb0a4724f1ae0",
+      "changed": true
+    },
+    {
+      "path": "references/source/runtime_data/06-runtime-test-suite/IPOS-TEXTQA-001/Runtime_Test_Suite_BLOCKED.md",
+      "source_sha256": "da998f8eec0f44ce692ee6b91dfa0516f354d977f3d88e8865156ed93a18f84b",
+      "current_sha256": "90aa58222edf83b6b3415719611bb22ef4b26899d03a0e25b267398ba0f3b96f",
+      "changed": true
+    },
+    {
+      "path": "references/source/runtime_data/06-runtime-test-suite/IPOS-THREEVIEW-001/Runtime_Test_Suite_BLOCKED.md",
+      "source_sha256": "3d7ce81985b3247f2d245dafecf216f17ae4815c2686ee366b9bba51d8c4c8af",
+      "current_sha256": "2df4455ea6d84ce745b3ac520b72d9a006ebaab3bfca2c656049aa96b96dda5e",
+      "changed": true
+    },
+    {
+      "path": "references/source/runtime_data/06-runtime-test-suite/IPOS-VISUAL-001/Runtime_Test_Suite.md",
+      "source_sha256": "5540aab665aff80e245a918bf4760e82b7ccac21e46a6c8d031e05bcb7419cc8",
+      "current_sha256": "5540aab665aff80e245a918bf4760e82b7ccac21e46a6c8d031e05bcb7419cc8",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/06-runtime-test-suite/IPOS-WORKWEAR-001/Runtime_Test_Suite_BLOCKED.md",
+      "source_sha256": "15b31674c6e001e08d1821ae2d86bf203faf37894276aacec2a2273606bdceac",
+      "current_sha256": "fb14d42f8b421c92bdf5b5629c452711af1306d5b52a43b9357e668b665da0c3",
+      "changed": true
+    },
+    {
+      "path": "references/source/runtime_data/06-runtime-test-suite/SEH-KH-001/Runtime_Test_Suite.md",
+      "source_sha256": "83099a7819c944c6d0a40ae5dfcf892525643430d98082e897796f3f12e20402",
+      "current_sha256": "83099a7819c944c6d0a40ae5dfcf892525643430d98082e897796f3f12e20402",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/06-runtime-test-suite/WIP-RESOURCE-001/Runtime_Test_Suite_BLOCKED.md",
+      "source_sha256": "b6ecdbff68325037da3fddb3865636259c90fe278a603e57b52339551e6934d0",
+      "current_sha256": "72d46e8304a6131fde37972541aa84350d5bfa68ef6d085c51f13c13f5552a14",
+      "changed": true
+    },
+    {
+      "path": "references/source/runtime_data/07-lovart-migration-package/IPOS-ASSET-001/STATUS_BLOCKED.md",
+      "source_sha256": "7685569aa67d892efc89231cfd867681fbe98abeb6068d7a0694623a4ab24331",
+      "current_sha256": "8392b3d58ef9e4cd52ea7dd87b71cc1cfc499698ad283d5d6bf1564d332313dd",
+      "changed": true
+    },
+    {
+      "path": "references/source/runtime_data/07-lovart-migration-package/IPOS-COLOR-001/STATUS_BLOCKED.md",
+      "source_sha256": "9ccfa4071b6659ae197d534f3d26f7960c62796627efaaca001594cddd8a7c6a",
+      "current_sha256": "b93cd72faa75e9a5623e81df85e8ba54ab485afa548ece7341b5a93bb87dc27e",
+      "changed": true
+    },
+    {
+      "path": "references/source/runtime_data/07-lovart-migration-package/IPOS-COMIC-001/01_Skill完整定义.md",
+      "source_sha256": "3c768806f23d4d7bc4740eaa8ca7b912f834ca33977cd99d38dc529f7f025064",
+      "current_sha256": "8feebafce4a5ef5477cb2628605852db36ee1f0d5af7df726ac6c0614eb2b3a3",
+      "changed": true
+    },
+    {
+      "path": "references/source/runtime_data/07-lovart-migration-package/IPOS-COMIC-001/02_Lovart_Skill_Instructions.md",
+      "source_sha256": "6a34f02141fd1d5a5d901772ff5ed45f0dd6e91c9bd98438d11830f1dff6efe6",
+      "current_sha256": "6a34f02141fd1d5a5d901772ff5ed45f0dd6e91c9bd98438d11830f1dff6efe6",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/07-lovart-migration-package/IPOS-COMIC-001/03_Lovart启动对话.md",
+      "source_sha256": "522d9d4d9687f79da5053c3a14feebde7c59218a945ceb14ef7857efbb384324",
+      "current_sha256": "522d9d4d9687f79da5053c3a14feebde7c59218a945ceb14ef7857efbb384324",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/07-lovart-migration-package/IPOS-COMIC-001/04_Examples.md",
+      "source_sha256": "ac3e17654359065f7bc3a766f355b19c2f87cb69ba704d8bfb90704a7083158f",
+      "current_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "changed": true
+    },
+    {
+      "path": "references/source/runtime_data/07-lovart-migration-package/IPOS-COMIC-001/05_QA_Checklist.md",
+      "source_sha256": "828fc99c9e43ec962684e3e581f10d997a52226492bc3d2a882d4000f324eb5e",
+      "current_sha256": "828fc99c9e43ec962684e3e581f10d997a52226492bc3d2a882d4000f324eb5e",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/07-lovart-migration-package/IPOS-COMIC-001/06_Migration_Metadata.json",
+      "source_sha256": "286b7b92eb5256069b3500cd13581eb887422e75fe1da610ddbec3b2a6eb68a7",
+      "current_sha256": "286b7b92eb5256069b3500cd13581eb887422e75fe1da610ddbec3b2a6eb68a7",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/07-lovart-migration-package/IPOS-DYNAMIC-GIF-001/STATUS_BLOCKED.md",
+      "source_sha256": "3e55cc9a6ff9f5cc0e96569f74e848d17bfb39f84529883b33ffca87712322cf",
+      "current_sha256": "11d79198f522f35bb548b692aeb2ca3885f76c84a51647deb84662facd993f1e",
+      "changed": true
+    },
+    {
+      "path": "references/source/runtime_data/07-lovart-migration-package/IPOS-IPCHAR-001/01_Skill完整定义.md",
+      "source_sha256": "2c0492bdcb6f346d64912c2792c8be313dbea5ad57c4477015ededf396f4869a",
+      "current_sha256": "a3e83b3f8660d5d54ea34e613bff11d415567af5cab0b1c25c77346b43cbfc81",
+      "changed": true
+    },
+    {
+      "path": "references/source/runtime_data/07-lovart-migration-package/IPOS-IPCHAR-001/02_Lovart_Skill_Instructions.md",
+      "source_sha256": "4427d4572d2fc02afab7f771a3df737547146ba48fd8dd894263f955cb783049",
+      "current_sha256": "4427d4572d2fc02afab7f771a3df737547146ba48fd8dd894263f955cb783049",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/07-lovart-migration-package/IPOS-IPCHAR-001/03_Lovart启动对话.md",
+      "source_sha256": "9c513e51f24b15602ebfc342d4355cff74b92389d197a1014371dac45cd15182",
+      "current_sha256": "9c513e51f24b15602ebfc342d4355cff74b92389d197a1014371dac45cd15182",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/07-lovart-migration-package/IPOS-IPCHAR-001/04_Examples.md",
+      "source_sha256": "ac3e17654359065f7bc3a766f355b19c2f87cb69ba704d8bfb90704a7083158f",
+      "current_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "changed": true
+    },
+    {
+      "path": "references/source/runtime_data/07-lovart-migration-package/IPOS-IPCHAR-001/05_QA_Checklist.md",
+      "source_sha256": "36dddc18c0e2e3d1e26b0e9913dc212babc376576e19dd4ae0573fe6f826a5f5",
+      "current_sha256": "36dddc18c0e2e3d1e26b0e9913dc212babc376576e19dd4ae0573fe6f826a5f5",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/07-lovart-migration-package/IPOS-IPCHAR-001/06_Migration_Metadata.json",
+      "source_sha256": "c7d6adfd70419f276fc2206d0492ae05a27d53a45a76c4bc210f848123cd4875",
+      "current_sha256": "c7d6adfd70419f276fc2206d0492ae05a27d53a45a76c4bc210f848123cd4875",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/07-lovart-migration-package/IPOS-MASTER-001/01_Skill完整定义.md",
+      "source_sha256": "a162ecfced962b4bf05c26b763f4944ff189ac0f8c257f44b793d2bb97f0410d",
+      "current_sha256": "7c69912e6934eda36d6f19b79a06507b8be2f2cd93dbbf789a068a1808f461e2",
+      "changed": true
+    },
+    {
+      "path": "references/source/runtime_data/07-lovart-migration-package/IPOS-MASTER-001/02_Lovart_Skill_Instructions.md",
+      "source_sha256": "210a22f9f8fc47e630a2a6303cecad02b916c67216c24ed674db69403d782125",
+      "current_sha256": "210a22f9f8fc47e630a2a6303cecad02b916c67216c24ed674db69403d782125",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/07-lovart-migration-package/IPOS-MASTER-001/03_Lovart启动对话.md",
+      "source_sha256": "a955d6a9ea87a4e2bac14ab839bedf769ef22336b58258903735bad86447ad2d",
+      "current_sha256": "a955d6a9ea87a4e2bac14ab839bedf769ef22336b58258903735bad86447ad2d",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/07-lovart-migration-package/IPOS-MASTER-001/04_Examples.md",
+      "source_sha256": "ac3e17654359065f7bc3a766f355b19c2f87cb69ba704d8bfb90704a7083158f",
+      "current_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "changed": true
+    },
+    {
+      "path": "references/source/runtime_data/07-lovart-migration-package/IPOS-MASTER-001/05_QA_Checklist.md",
+      "source_sha256": "aa5c757eef78c8419e98789ef30eb104f6157c965042821c359e9ccd405affd6",
+      "current_sha256": "aa5c757eef78c8419e98789ef30eb104f6157c965042821c359e9ccd405affd6",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/07-lovart-migration-package/IPOS-MASTER-001/06_Migration_Metadata.json",
+      "source_sha256": "c82dfe3bb8118e83757db432592dc6b35c8c62d04c0c94c58f1c3e00ba401771",
+      "current_sha256": "c82dfe3bb8118e83757db432592dc6b35c8c62d04c0c94c58f1c3e00ba401771",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/07-lovart-migration-package/IPOS-POSTER-001/STATUS_BLOCKED.md",
+      "source_sha256": "af3bcf3887ca898311301bfb4dc3ea1fe2574ff415e701f2a270c8d279da1fb8",
+      "current_sha256": "823884d8c1435884aa1499fd04e843747e6a0dbbd6768b363a665d2586c06f51",
+      "changed": true
+    },
+    {
+      "path": "references/source/runtime_data/07-lovart-migration-package/IPOS-QA-001/STATUS_BLOCKED.md",
+      "source_sha256": "6964c07bce4a9894879a41ce42d3212c6ebf63d9aa7bfee14bf5116d61339106",
+      "current_sha256": "6964c07bce4a9894879a41ce42d3212c6ebf63d9aa7bfee14bf5116d61339106",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/07-lovart-migration-package/IPOS-STATIC-EMOJI-001/01_Skill完整定义.md",
+      "source_sha256": "ee41a8750218a12d9df70bd77489504c1941bd3abbb942fc355310cb143577c8",
+      "current_sha256": "61d0ee08a2169d6eb86949df6be542e867723ff88e41f87a9a6b0f5ac090c9d4",
+      "changed": true
+    },
+    {
+      "path": "references/source/runtime_data/07-lovart-migration-package/IPOS-STATIC-EMOJI-001/02_Lovart_Skill_Instructions.md",
+      "source_sha256": "e2cd54f4068e1eeef091e2d3a37e2d0ff3d848b118b7505c1dc407460cb0b4fc",
+      "current_sha256": "e2cd54f4068e1eeef091e2d3a37e2d0ff3d848b118b7505c1dc407460cb0b4fc",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/07-lovart-migration-package/IPOS-STATIC-EMOJI-001/03_Lovart启动对话.md",
+      "source_sha256": "b4491d2782ee59e59a724f851baf97a3a7eb98422986c066541cc93aa1239e76",
+      "current_sha256": "b4491d2782ee59e59a724f851baf97a3a7eb98422986c066541cc93aa1239e76",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/07-lovart-migration-package/IPOS-STATIC-EMOJI-001/04_Examples.md",
+      "source_sha256": "ac3e17654359065f7bc3a766f355b19c2f87cb69ba704d8bfb90704a7083158f",
+      "current_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "changed": true
+    },
+    {
+      "path": "references/source/runtime_data/07-lovart-migration-package/IPOS-STATIC-EMOJI-001/05_QA_Checklist.md",
+      "source_sha256": "2e6b365cb13b20548b2cc343d40e24e167893ccee9d5c10899de0a4b2a76bb84",
+      "current_sha256": "2e6b365cb13b20548b2cc343d40e24e167893ccee9d5c10899de0a4b2a76bb84",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/07-lovart-migration-package/IPOS-STATIC-EMOJI-001/06_Migration_Metadata.json",
+      "source_sha256": "d6dd9597198bc208db75dbef31a75712a2ae6121ba9107366c613e4543dcba49",
+      "current_sha256": "d6dd9597198bc208db75dbef31a75712a2ae6121ba9107366c613e4543dcba49",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/07-lovart-migration-package/IPOS-SUPPORT-001/STATUS_BLOCKED.md",
+      "source_sha256": "11d022fb5a9967e28a107f632a4bd8d1b2a7914e12966f3c1281760269ffeb12",
+      "current_sha256": "0b519ae225542a61e064a9e6f82ed73065aea2359b6da5bdaacc3485a4f71022",
+      "changed": true
+    },
+    {
+      "path": "references/source/runtime_data/07-lovart-migration-package/IPOS-TEXTQA-001/STATUS_BLOCKED.md",
+      "source_sha256": "ddff6e1f11296802b9ea929ac782e1fd9cfc5d9009dad80947fb293b8f0a6e09",
+      "current_sha256": "97758a6c54cda2fb37e4b97821cce9ec5c81eae3535ebf4b87f81c8bb4697de8",
+      "changed": true
+    },
+    {
+      "path": "references/source/runtime_data/07-lovart-migration-package/IPOS-THREEVIEW-001/STATUS_BLOCKED.md",
+      "source_sha256": "59698fd28ea353b951419c9b61e178758fe0f798ee8988adbdfed9beb2ebc06d",
+      "current_sha256": "80bdb8c975cac43c236c390f79336f67824f99719ea61c44051fea8ae6616681",
+      "changed": true
+    },
+    {
+      "path": "references/source/runtime_data/07-lovart-migration-package/IPOS-VISUAL-001/01_Skill完整定义.md",
+      "source_sha256": "76a37565b764ab27ee3a413bcef10388359eadbecaa2420c92c753cbb61de058",
+      "current_sha256": "9a4c2fbd8d371d82202a0e5c428787feaaf60ebacdc921d94236b6456e1e13ce",
+      "changed": true
+    },
+    {
+      "path": "references/source/runtime_data/07-lovart-migration-package/IPOS-VISUAL-001/02_Lovart_Skill_Instructions.md",
+      "source_sha256": "d73a97ab7e41440688c431a6fedf0893df71d2062e5d1e884b0f3c9efac50073",
+      "current_sha256": "d73a97ab7e41440688c431a6fedf0893df71d2062e5d1e884b0f3c9efac50073",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/07-lovart-migration-package/IPOS-VISUAL-001/03_Lovart启动对话.md",
+      "source_sha256": "334652abe5fc34d8cd844b9123e0baba788707d09d162bc5fe6fe16b28234943",
+      "current_sha256": "334652abe5fc34d8cd844b9123e0baba788707d09d162bc5fe6fe16b28234943",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/07-lovart-migration-package/IPOS-VISUAL-001/04_Examples.md",
+      "source_sha256": "ac3e17654359065f7bc3a766f355b19c2f87cb69ba704d8bfb90704a7083158f",
+      "current_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "changed": true
+    },
+    {
+      "path": "references/source/runtime_data/07-lovart-migration-package/IPOS-VISUAL-001/05_QA_Checklist.md",
+      "source_sha256": "5540aab665aff80e245a918bf4760e82b7ccac21e46a6c8d031e05bcb7419cc8",
+      "current_sha256": "5540aab665aff80e245a918bf4760e82b7ccac21e46a6c8d031e05bcb7419cc8",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/07-lovart-migration-package/IPOS-VISUAL-001/06_Migration_Metadata.json",
+      "source_sha256": "85832f909884da584ccd660744b6bf6e2606ee65962326a180157a895b81e0d6",
+      "current_sha256": "85832f909884da584ccd660744b6bf6e2606ee65962326a180157a895b81e0d6",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/07-lovart-migration-package/IPOS-WORKWEAR-001/STATUS_BLOCKED.md",
+      "source_sha256": "b9d7a0f2a4e655c478d77a5eea669452ed5ba6206af274b1252fbca73e606408",
+      "current_sha256": "49a303f308ed6e5c03e333cfc9ebf04574e4f5f98d39868c0d696cdc7fa01425",
+      "changed": true
+    },
+    {
+      "path": "references/source/runtime_data/07-lovart-migration-package/SEH-KH-001/01_Skill完整定义.md",
+      "source_sha256": "dc9ad745bd7e68cf24194907f4064653521509e0bc38cabe011b06463eb0d76f",
+      "current_sha256": "747712dc821335e63fd58b6b628694820fd50d2c8f6fa5dfb5bc92fb21d65ecf",
+      "changed": true
+    },
+    {
+      "path": "references/source/runtime_data/07-lovart-migration-package/SEH-KH-001/02_Lovart_Skill_Instructions.md",
+      "source_sha256": "555f13798659862a8028e008656ce3e929b3e0b09711a2f05e1451461f1a5e2a",
+      "current_sha256": "555f13798659862a8028e008656ce3e929b3e0b09711a2f05e1451461f1a5e2a",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/07-lovart-migration-package/SEH-KH-001/03_Lovart启动对话.md",
+      "source_sha256": "b36437e5f8492d6bb9f23d1b55009f571c9bab546e9849e2d343bb95ba112221",
+      "current_sha256": "b36437e5f8492d6bb9f23d1b55009f571c9bab546e9849e2d343bb95ba112221",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/07-lovart-migration-package/SEH-KH-001/04_Examples.md",
+      "source_sha256": "ac3e17654359065f7bc3a766f355b19c2f87cb69ba704d8bfb90704a7083158f",
+      "current_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "changed": true
+    },
+    {
+      "path": "references/source/runtime_data/07-lovart-migration-package/SEH-KH-001/05_QA_Checklist.md",
+      "source_sha256": "83099a7819c944c6d0a40ae5dfcf892525643430d98082e897796f3f12e20402",
+      "current_sha256": "83099a7819c944c6d0a40ae5dfcf892525643430d98082e897796f3f12e20402",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/07-lovart-migration-package/SEH-KH-001/06_Migration_Metadata.json",
+      "source_sha256": "00c2b84a42212ef3240338ff739d2052b362f996d27ecdb046f0af6afcca19c0",
+      "current_sha256": "00c2b84a42212ef3240338ff739d2052b362f996d27ecdb046f0af6afcca19c0",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/07-lovart-migration-package/WIP-RESOURCE-001/STATUS_BLOCKED.md",
+      "source_sha256": "3f05e37267aeb07475d499f144f95608940bdb96155d6590a8fbb9576ec3e024",
+      "current_sha256": "533727b6cb9348fe3b1729d0c9b933073994c1530ef12bae9e41042624ccfab6",
+      "changed": true
+    },
+    {
+      "path": "references/source/runtime_data/08-deployment-verification/DEPLOYMENT_VERIFICATION.md",
+      "source_sha256": "c1cfdf7b90a4aa6f055e7e9fbea04ec449749e4a1fa729b45b2d4e22c323e347",
+      "current_sha256": "247a7a82f1e903b251d704746db9cc277218a4791bc60143ef4f75078ca07973",
+      "changed": true
+    },
+    {
+      "path": "references/source/runtime_data/09-deployment-drafts/asset-interface/module.md",
+      "source_sha256": "ddc822e8d5158334608dbb60d889638a367cc0da62448365f47b770305b90102",
+      "current_sha256": "ddc822e8d5158334608dbb60d889638a367cc0da62448365f47b770305b90102",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/09-deployment-drafts/color-system/module.md",
+      "source_sha256": "5aace6469904bf43ef9321e7968d4c010aa0e67f5f16352bca0152939aaa6a42",
+      "current_sha256": "5aace6469904bf43ef9321e7968d4c010aa0e67f5f16352bca0152939aaa6a42",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/09-deployment-drafts/ip-poster-design/module.md",
+      "source_sha256": "44e54dfc9f29aeb40a993f358a8fc56d941d5c3444d545d8570fa00af34bf919",
+      "current_sha256": "44e54dfc9f29aeb40a993f358a8fc56d941d5c3444d545d8570fa00af34bf919",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/09-deployment-drafts/ip-three-view-extension/module.md",
+      "source_sha256": "83c522e18464eb627e1bf3a361a5b60cf4dbe7ee0105536f1e7b6a4cde91145c",
+      "current_sha256": "83c522e18464eb627e1bf3a361a5b60cf4dbe7ee0105536f1e7b6a4cde91145c",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/09-deployment-drafts/occupational-clothing-asset-skill/module.md",
+      "source_sha256": "bb52234b93661fb97aa2708667c4115ca418dc8888724d2e244ad01936770c23",
+      "current_sha256": "bb52234b93661fb97aa2708667c4115ca418dc8888724d2e244ad01936770c23",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/09-deployment-drafts/README.md",
+      "source_sha256": "e0e5c0821ef28d4a7add79338251040687f4e79ee3be6f28231c9638762d77b1",
+      "current_sha256": "e0e5c0821ef28d4a7add79338251040687f4e79ee3be6f28231c9638762d77b1",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/09-deployment-drafts/side-character-design/module.md",
+      "source_sha256": "90aaf28afb698842c6fd2156d4a697adb6122efd60c42cfee6f7f01cacd9bded",
+      "current_sha256": "90aaf28afb698842c6fd2156d4a697adb6122efd60c42cfee6f7f01cacd9bded",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/09-deployment-drafts/text-qa-skill/module.md",
+      "source_sha256": "d87b19fea50f1e4a739c08e72d7d1ab31814feeda148f09dbe46eccc5ae2323a",
+      "current_sha256": "d87b19fea50f1e4a739c08e72d7d1ab31814feeda148f09dbe46eccc5ae2323a",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/ALIGNMENT_REPORT.md",
+      "source_sha256": "5ff2700e04c41b7011bf264e69f12e3e389e68d4f138f4645f62373108c67827",
+      "current_sha256": "5ff2700e04c41b7011bf264e69f12e3e389e68d4f138f4645f62373108c67827",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/archive/ip-extension-workflow-master/ip-extension-workflow-master/references/comic_workflow.md",
+      "source_sha256": "c8a26a39d0dc08de4c7574e6e4eeda0debc69e9ed17f16a72f8effae32fca4f3",
+      "current_sha256": "60db5617490d7b5f2abf402bd49d4521c73a77524c8fa42d8cdffc101f44e7b9",
+      "changed": true
+    },
+    {
+      "path": "references/source/runtime_data/archive/ip-extension-workflow-master/module.md",
+      "source_sha256": "7f1389d1b909b633520fc55f24ca84809adf0bafe523ba784739c44f8e958c6c",
+      "current_sha256": "7f1389d1b909b633520fc55f24ca84809adf0bafe523ba784739c44f8e958c6c",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/archive/ip-extension-workflow-master/references/comic_workflow.md",
+      "source_sha256": "c8a26a39d0dc08de4c7574e6e4eeda0debc69e9ed17f16a72f8effae32fca4f3",
+      "current_sha256": "60db5617490d7b5f2abf402bd49d4521c73a77524c8fa42d8cdffc101f44e7b9",
+      "changed": true
+    },
+    {
+      "path": "references/source/runtime_data/archive/ip-extension-workflow-master/references/master_workflow.md",
+      "source_sha256": "c28c807a2b607b3f4e8959084bc2ef875faf84f9430f6e1bb97cbf4bcb384270",
+      "current_sha256": "0ba96ddc076709d1805adba9c3cbf696852deb5b329bf0001325e0cfb9a835f5",
+      "changed": true
+    },
+    {
+      "path": "references/source/runtime_data/archive/ip-extension-workflow-master/references/resource_library/00_MASTER/00_SKILL_IDENTITY.md",
+      "source_sha256": "3f6ff3f06bd05e1b6c7ed47b53e54fdf3585a2b98f8682299d1f3cf3b697adf7",
+      "current_sha256": "3f6ff3f06bd05e1b6c7ed47b53e54fdf3585a2b98f8682299d1f3cf3b697adf7",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/archive/ip-extension-workflow-master/references/resource_library/00_MASTER/01_SKILL_TRIGGER.md",
+      "source_sha256": "911a8e8a444ff4f563c7ea3455314f0ed8f1185c75e33cd63d1af54671d3c4cc",
+      "current_sha256": "911a8e8a444ff4f563c7ea3455314f0ed8f1185c75e33cd63d1af54671d3c4cc",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/archive/ip-extension-workflow-master/references/resource_library/00_MASTER/02_INPUT_SCHEMA.md",
+      "source_sha256": "9f0881d3abe8024d625d6ddc17035ba9dfa4530415eaa05aed64b92b55c17bbe",
+      "current_sha256": "9f0881d3abe8024d625d6ddc17035ba9dfa4530415eaa05aed64b92b55c17bbe",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/archive/ip-extension-workflow-master/references/resource_library/00_MASTER/03_WORKFLOW.md",
+      "source_sha256": "fa07b135645dba19221f5d4382a0c354253c9eb558a3d6f44379ef802c2c352c",
+      "current_sha256": "fa07b135645dba19221f5d4382a0c354253c9eb558a3d6f44379ef802c2c352c",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/archive/ip-extension-workflow-master/references/resource_library/00_MASTER/04_STATE_LOCK_RUNTIME.md",
+      "source_sha256": "230134139bff5a745c76602cf0578d22ad3bb024d2cb0293d1931d7c690fe365",
+      "current_sha256": "230134139bff5a745c76602cf0578d22ad3bb024d2cb0293d1931d7c690fe365",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/archive/ip-extension-workflow-master/references/resource_library/00_MASTER/05_RESOURCE_SCHEMA.md",
+      "source_sha256": "d44ed55cfa8a63d276e7f281bc6719fc2e0424479af4397e70a8083a82a021a6",
+      "current_sha256": "d44ed55cfa8a63d276e7f281bc6719fc2e0424479af4397e70a8083a82a021a6",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/archive/ip-extension-workflow-master/references/resource_library/00_MASTER/06_NAMING_TAG_SOURCE.md",
+      "source_sha256": "02d30b2707c622f5c1e186459be181dd597fa58ea411758a622ba4ba71c956d2",
+      "current_sha256": "02d30b2707c622f5c1e186459be181dd597fa58ea411758a622ba4ba71c956d2",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/archive/ip-extension-workflow-master/references/resource_library/00_MASTER/07_QA_RULE.md",
+      "source_sha256": "25b26d5cf09a88d47e5c19c8a210e8a09f8795d5ec51ca0a21c10cf887c6808d",
+      "current_sha256": "25b26d5cf09a88d47e5c19c8a210e8a09f8795d5ec51ca0a21c10cf887c6808d",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/archive/ip-extension-workflow-master/references/resource_library/00_MASTER/08_PACK_PROTOCOL.md",
+      "source_sha256": "aa18ee8237131cb2383184af94e015b47bb5b2d1c4a362eca23e442a9887441b",
+      "current_sha256": "aa18ee8237131cb2383184af94e015b47bb5b2d1c4a362eca23e442a9887441b",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/archive/ip-extension-workflow-master/references/resource_library/00_MASTER/09_ITERATION_VERSION.md",
+      "source_sha256": "2169f30b96517299ac2007c7ffd47dd866c0b9896f3ad9a45844cfa57cce0867",
+      "current_sha256": "2169f30b96517299ac2007c7ffd47dd866c0b9896f3ad9a45844cfa57cce0867",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/archive/ip-extension-workflow-master/references/resource_library/00_MASTER/10_MASTER_SKILL.md",
+      "source_sha256": "8f28afdbc718e7e32d286f735f053585e4d156e3105bd88159c0809a710cb346",
+      "current_sha256": "8f28afdbc718e7e32d286f735f053585e4d156e3105bd88159c0809a710cb346",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/archive/ip-extension-workflow-master/references/resource_library/README.md",
+      "source_sha256": "0a675c70d6af7d1cbd2b1c25365d4790b6e0dddf97309db0571af2146ffd28f4",
+      "current_sha256": "0a675c70d6af7d1cbd2b1c25365d4790b6e0dddf97309db0571af2146ffd28f4",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/archive/ip-extension-workflow-master/references/visual_design_system.md",
+      "source_sha256": "cddc7ba74c0edea04e1be8fc876eb4e5bffb363502481cf67a0e732e2124b9bf",
+      "current_sha256": "903966bb1337091b0a2e8af4c8363f0094b3f6277fa8faf5a381c7e8aa418ca2",
+      "changed": true
+    },
+    {
+      "path": "references/source/runtime_data/archive/ip-sticker-gif-batch-SKILL.bak.md",
+      "source_sha256": "48103ad7410f231cb852c8c7c35d681de2558d52714530245383bdf30e1f0e8b",
+      "current_sha256": "9b96cbb18bbc1ed6a16ade369cdd8f3cadbc7741687c62eadaa54b80b0813430",
+      "changed": true
+    },
+    {
+      "path": "references/source/runtime_data/ipos.py",
+      "source_sha256": "948827847c78abc5c0a0f33b3b43f59b258589cde8a0ed67483d76171928873e",
+      "current_sha256": "948827847c78abc5c0a0f33b3b43f59b258589cde8a0ed67483d76171928873e",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/manifest.json",
+      "source_sha256": "102e49d2f187654846b27e9c2139eefabca3ef283cfdabcbeff2c882ecc0efef",
+      "current_sha256": "102e49d2f187654846b27e9c2139eefabca3ef283cfdabcbeff2c882ecc0efef",
+      "changed": false
+    },
+    {
+      "path": "references/source/runtime_data/README.md",
+      "source_sha256": "bf2ea27f84c57dddcb8f1e07288496c5876416e31517dfbc1f14cdecbc383a18",
+      "current_sha256": "bf2ea27f84c57dddcb8f1e07288496c5876416e31517dfbc1f14cdecbc383a18",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/design-image-studio/.gitignore",
+      "source_sha256": "096efd1d7491b8357467acf972a84c86086f7a25dc50913b1399d9c7a6e92893",
+      "current_sha256": "096efd1d7491b8357467acf972a84c86086f7a25dc50913b1399d9c7a6e92893",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/design-image-studio/LICENSE",
+      "source_sha256": "25ecc4eedd2c8521512902803875de86bc1d99a4c2bc691dd85cba6d54bceedb",
+      "current_sha256": "25ecc4eedd2c8521512902803875de86bc1d99a4c2bc691dd85cba6d54bceedb",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/design-image-studio/module.md",
+      "source_sha256": "e5634701cad6737e7857880037cd4cdf95e7c9fef8874269b1cb484b9a33a328",
+      "current_sha256": "e5634701cad6737e7857880037cd4cdf95e7c9fef8874269b1cb484b9a33a328",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/design-image-studio/README.md",
+      "source_sha256": "22c8483bab21649de1049c5ee6cc74e7cd9d78934d5f928abe1ef7b5a257f915",
+      "current_sha256": "4cc62df5be4386bf3904bf10ae08850f652ae3fa808cd0c9a687f5cd943ade35",
+      "changed": true
+    },
+    {
+      "path": "references/source/skills_user/design-image-studio/references/anti-slop-and-failure-patterns.md",
+      "source_sha256": "9869ad505b906b8483f50a157b00b2463f8b4d54176b1a63caa376edd0c6c6d7",
+      "current_sha256": "a24b135623eeee643128798287ac8a5f16d8eda5e7c4dd454448d2dedf4f988f",
+      "changed": true
+    },
+    {
+      "path": "references/source/skills_user/design-image-studio/references/claude-design-map.md",
+      "source_sha256": "d1d29cbf52b93d8a379e6fecb66ba96802ec55dbe62cc6a92562823ca698fceb",
+      "current_sha256": "ac9f8c4ab9fbc0829038deb3a1a64b1f5590aa3853882ed793b97c55cf1bad2c",
+      "changed": true
+    },
+    {
+      "path": "references/source/skills_user/design-image-studio/references/claude-design-sys-prompt-full.txt",
+      "source_sha256": "f73a8118a2a3d4525941aa35e68a5e1ecf4d40a043d3cb1329102fff8c5ca104",
+      "current_sha256": "e75a5813906ba308796d22dc68862cd3147242e40026a6b8d0c1f8365ca9d8fb",
+      "changed": true
+    },
+    {
+      "path": "references/source/skills_user/design-image-studio/references/design-compiler.md",
+      "source_sha256": "ac71022ab8a7c3007124eae3cd4c4c2606c96b8e1e83057fab283edf6dfa7e7e",
+      "current_sha256": "65cb789779375eb395ff4d5cf124ea08cbce75a04c1e3b6252592d15e62eb26c",
+      "changed": true
+    },
+    {
+      "path": "references/source/skills_user/design-image-studio/references/design-principles.md",
+      "source_sha256": "e0c0c7b8138315fcd7cabeb51d28057185c7803359034bf34e98afc61dfbde4b",
+      "current_sha256": "e0c0c7b8138315fcd7cabeb51d28057185c7803359034bf34e98afc61dfbde4b",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/design-image-studio/references/infographic.md",
+      "source_sha256": "c663388b06ec5a469566c2d6f7f568fe397aec9584cdcc4b9b71f99d47221b92",
+      "current_sha256": "d01ad171302ef605f27fb2bf618629598163d6ec03666b2a49dd82dc0960388d",
+      "changed": true
+    },
+    {
+      "path": "references/source/skills_user/design-image-studio/references/model-routing.md",
+      "source_sha256": "89ce785a07449b898fba3f13e52f739463eb4069df98195a823768f4c135ab94",
+      "current_sha256": "8f9b0e691d17e06392c2987d8895304b27b238317a59a092ad6215da45b7aec1",
+      "changed": true
+    },
+    {
+      "path": "references/source/skills_user/design-image-studio/references/models.md",
+      "source_sha256": "280cde9a715f47dacebac2b5b0edab3b378a66e11337064466ae180d0c4e728f",
+      "current_sha256": "280cde9a715f47dacebac2b5b0edab3b378a66e11337064466ae180d0c4e728f",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/design-image-studio/references/poster.md",
+      "source_sha256": "d118972faa826227a7e0bca7ddcf637e4df6f1d74e6e56d173cb50b75f14f8d1",
+      "current_sha256": "eadf01177c4b9aaf6a5ef2caf8c67fd7aab95c69f5b91c3d77edf2040508c6ee",
+      "changed": true
+    },
+    {
+      "path": "references/source/skills_user/design-image-studio/references/ppt-visual.md",
+      "source_sha256": "6cb10b8d7962647a934b403c7f4a8d0c3f82efb04373d521164fe905201e0d62",
+      "current_sha256": "c97cb73d78d9fac6e457cd037e9572cfb16d4f1b5d6c874853acd0b1e0043632",
+      "changed": true
+    },
+    {
+      "path": "references/source/skills_user/design-image-studio/references/product-image.md",
+      "source_sha256": "c2c65d92e0c8eef7ca3386bd150e8c65418d13014f9c56e8138172fe65487ad8",
+      "current_sha256": "20a2941303af7cbb298d17f3582df968a49eef9945ede1c4935291b6a491742a",
+      "changed": true
+    },
+    {
+      "path": "references/source/skills_user/design-image-studio/references/prompt-framework.md",
+      "source_sha256": "1071f3865629ee75f54cbb7aa845c01a5c5fd426a216f2b8614853ab07d72c42",
+      "current_sha256": "b6b5ad5f3398b2356fa7881f723aabad688ebf46b60b73aa677c16666bbea79e",
+      "changed": true
+    },
+    {
+      "path": "references/source/skills_user/design-image-studio/references/teaching-demo.md",
+      "source_sha256": "d5800f513f887a557aab8f9904d0fa45c59a777ec1b1e144d17e1907939db018",
+      "current_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "changed": true
+    },
+    {
+      "path": "references/source/skills_user/design-image-studio/references/troubleshooting.md",
+      "source_sha256": "7f08f1c987a8602b602f694d51ae7d9e1ff43dff5480dd1eead57f5a13b3a8ad",
+      "current_sha256": "7f08f1c987a8602b602f694d51ae7d9e1ff43dff5480dd1eead57f5a13b3a8ad",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/design-image-studio/requirements.txt",
+      "source_sha256": "0fa9370060cb923e871db78ad3cda6258135e28c0b44c25231a7446c6d79bd0f",
+      "current_sha256": "0fa9370060cb923e871db78ad3cda6258135e28c0b44c25231a7446c6d79bd0f",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/design-image-studio/scripts/design_image.py",
+      "source_sha256": "97af57361a8e8f722bae6d07939fc248e82c34ea8e1e0b5e855b1797d87afa52",
+      "current_sha256": "97af57361a8e8f722bae6d07939fc248e82c34ea8e1e0b5e855b1797d87afa52",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/design-image-studio/scripts/generate.py",
+      "source_sha256": "9c093125354491313d9f4ae91862829a5bb84c40e8fe4fadee91a432ebec491e",
+      "current_sha256": "9c093125354491313d9f4ae91862829a5bb84c40e8fe4fadee91a432ebec491e",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/generate-meme-gif-pack/assets/fonts/OFL.txt",
+      "source_sha256": "91ef06981e715027e93a66e95fe827db07c4c959dbca164489509febc0dfe400",
+      "current_sha256": "91ef06981e715027e93a66e95fe827db07c4c959dbca164489509febc0dfe400",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/generate-meme-gif-pack/assets/fonts/ZCOOLKuaiLe-Regular.ttf",
+      "source_sha256": "812a6fc1fe54b6d73a419245c32dfeba8aa33104d5be90d1cf6af082007cb71d",
+      "current_sha256": "812a6fc1fe54b6d73a419245c32dfeba8aa33104d5be90d1cf6af082007cb71d",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/generate-meme-gif-pack/module.md",
+      "source_sha256": "cf79edf3f32eabe2d627b673bf175f15338af722baa0f89b309cf49284b347a2",
+      "current_sha256": "cf79edf3f32eabe2d627b673bf175f15338af722baa0f89b309cf49284b347a2",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/generate-meme-gif-pack/references/agent-rules.md",
+      "source_sha256": "1f9a82ea550189291cf3932a11fd171b95a94aa3faae75eeccc7aad7e530fa27",
+      "current_sha256": "1f9a82ea550189291cf3932a11fd171b95a94aa3faae75eeccc7aad7e530fa27",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/generate-meme-gif-pack/references/commands.md",
+      "source_sha256": "2eabbb5c05c43b9202fb8ce7614fcf492a63c429661a3e426f019a5709f34905",
+      "current_sha256": "2eabbb5c05c43b9202fb8ce7614fcf492a63c429661a3e426f019a5709f34905",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/generate-meme-gif-pack/references/dense-frames.md",
+      "source_sha256": "a4f8e6830b3b737878f75ede6b922e39f3c85e99b3d032e6091033a7a672ddb7",
+      "current_sha256": "a4f8e6830b3b737878f75ede6b922e39f3c85e99b3d032e6091033a7a672ddb7",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/generate-meme-gif-pack/references/meme-library.md",
+      "source_sha256": "275fe9710b838b6190c61fe3f0441dea15e789702d1360ad770ad4c7767b214e",
+      "current_sha256": "275fe9710b838b6190c61fe3f0441dea15e789702d1360ad770ad4c7767b214e",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/generate-meme-gif-pack/references/personas.md",
+      "source_sha256": "13effed46591c5548c984754932889e215d743c38de6bb7d7c9b946aa42d29b9",
+      "current_sha256": "13effed46591c5548c984754932889e215d743c38de6bb7d7c9b946aa42d29b9",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/generate-meme-gif-pack/references/pressure-scenarios.md",
+      "source_sha256": "ad9a871b3237e5e738a882436eea31159bf810fc852b123886c5661eca2ab2c7",
+      "current_sha256": "ad9a871b3237e5e738a882436eea31159bf810fc852b123886c5661eca2ab2c7",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/generate-meme-gif-pack/references/prompt-rules.md",
+      "source_sha256": "094ee9621ceca6b8be0eca7c39d9d6ca5b9059f6f44514e66a8939ac48ef77b7",
+      "current_sha256": "fd7b942888074f2b18f0adcf0e7106fbb288c5c7492eb2b5a6225feb6c25c68f",
+      "changed": true
+    },
+    {
+      "path": "references/source/skills_user/generate-meme-gif-pack/references/qc-checklist.md",
+      "source_sha256": "e652a4ae2d5d637c2d7687936b5a28249a814e8c9c6fde43819b9dfbf057fbc8",
+      "current_sha256": "e652a4ae2d5d637c2d7687936b5a28249a814e8c9c6fde43819b9dfbf057fbc8",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/generate-meme-gif-pack/references/styles.md",
+      "source_sha256": "70b8e6b9223ae0091f3fa18c2483e3bdd9b7ded7d036ac6a200895dd3ecc804b",
+      "current_sha256": "70b8e6b9223ae0091f3fa18c2483e3bdd9b7ded7d036ac6a200895dd3ecc804b",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/generate-meme-gif-pack/references/tool-boundary.md",
+      "source_sha256": "5c126ae8e5e749ca004af38ac08fe77c749e29b5d851a6bfdd95436f51a74d4d",
+      "current_sha256": "5c126ae8e5e749ca004af38ac08fe77c749e29b5d851a6bfdd95436f51a74d4d",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/generate-meme-gif-pack/references/wechat-platform-upload.md",
+      "source_sha256": "5e87178215348204174c27b7e787f236dcc013afceb8748265e4dde7201dabaa",
+      "current_sha256": "5e87178215348204174c27b7e787f236dcc013afceb8748265e4dde7201dabaa",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/generate-meme-gif-pack/references/wechat-spec.md",
+      "source_sha256": "5f3dc527d7bc20a5a4b11507206c197d060711067196834c8f24292ecf14c5c5",
+      "current_sha256": "5f3dc527d7bc20a5a4b11507206c197d060711067196834c8f24292ecf14c5c5",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/generate-meme-gif-pack/references/workflow.md",
+      "source_sha256": "837bbab7d8de7c38f47abdc145ed769a8b138ecdc67ea57ddc96921b3e66a2f3",
+      "current_sha256": "837bbab7d8de7c38f47abdc145ed769a8b138ecdc67ea57ddc96921b3e66a2f3",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/generate-meme-gif-pack/scripts/dense_frames.py",
+      "source_sha256": "69d67951340495e21c0dc77b06f15cb09add8b675bd328fb4a81b11ebaf8bc45",
+      "current_sha256": "69d67951340495e21c0dc77b06f15cb09add8b675bd328fb4a81b11ebaf8bc45",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/generate-meme-gif-pack/scripts/imagegen_client.py",
+      "source_sha256": "1ed3d8d8f4a41db16a651c1e801133055509e873e660281e4aa2f76310be2249",
+      "current_sha256": "1ed3d8d8f4a41db16a651c1e801133055509e873e660281e4aa2f76310be2249",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/generate-meme-gif-pack/scripts/meme_pack.py",
+      "source_sha256": "cf9e675c8db77933022c5b2b689c27fc49d01006f5758f571fa1386768969f56",
+      "current_sha256": "cf9e675c8db77933022c5b2b689c27fc49d01006f5758f571fa1386768969f56",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/gif-sticker-maker/assets/image-prompt-template.txt",
+      "source_sha256": "1239e2ede72babb990776e7d66b6c1fddda9fae513bc417063e2adfca9071434",
+      "current_sha256": "1239e2ede72babb990776e7d66b6c1fddda9fae513bc417063e2adfca9071434",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/gif-sticker-maker/assets/video-prompt-template.txt",
+      "source_sha256": "55f0c64ccd128b76c40f7980f33bca6bb0df03842f8f5ff8aef377c85a5a632b",
+      "current_sha256": "55f0c64ccd128b76c40f7980f33bca6bb0df03842f8f5ff8aef377c85a5a632b",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/gif-sticker-maker/module.md",
+      "source_sha256": "57002b47b7aaffb784acedae2750e14a75dc18ba58edb003f846755d7eb0c447",
+      "current_sha256": "57002b47b7aaffb784acedae2750e14a75dc18ba58edb003f846755d7eb0c447",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/gif-sticker-maker/references/captions.md",
+      "source_sha256": "ae7ffa4720dfb3266e0e8b6b1754aa31f9a301b8770899d7fdab6ce7c9b689d6",
+      "current_sha256": "ae7ffa4720dfb3266e0e8b6b1754aa31f9a301b8770899d7fdab6ce7c9b689d6",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/gif-sticker-maker/references/requirements.txt",
+      "source_sha256": "b7ac87e559f7b5c5f3e7cc3f06fb5f0c67af564e966df21cd78a9587c64a991b",
+      "current_sha256": "b7ac87e559f7b5c5f3e7cc3f06fb5f0c67af564e966df21cd78a9587c64a991b",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/gif-sticker-maker/scripts/convert_mp4_to_gif.py",
+      "source_sha256": "4b563292a76fee031437caf22582e87a89935d8274273e57519f5e36780a10b1",
+      "current_sha256": "4b563292a76fee031437caf22582e87a89935d8274273e57519f5e36780a10b1",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/gif-sticker-maker/scripts/minimax_image.py",
+      "source_sha256": "5dd8cc2585514a85549679fb86d6105a1c775594915874a01567da842e27be5d",
+      "current_sha256": "5dd8cc2585514a85549679fb86d6105a1c775594915874a01567da842e27be5d",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/gif-sticker-maker/scripts/minimax_video.py",
+      "source_sha256": "6ce81cea0d1df844108f24d6e062d8ab168463f54d9ee5f574a9b2a5f6a71f50",
+      "current_sha256": "6ce81cea0d1df844108f24d6e062d8ab168463f54d9ee5f574a9b2a5f6a71f50",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/guizang-material-illustration/.gitignore",
+      "source_sha256": "96da40a82182ae7556093f19326fefb5b9a7e5d41d29264d870b8477c76dcee1",
+      "current_sha256": "96da40a82182ae7556093f19326fefb5b9a7e5d41d29264d870b8477c76dcee1",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/guizang-material-illustration/agents/openai.yaml",
+      "source_sha256": "4e2db8e9459d8c24fc37aca8bd1cd487b64d51913cf1446a5821452dfd14a7aa",
+      "current_sha256": "4e2db8e9459d8c24fc37aca8bd1cd487b64d51913cf1446a5821452dfd14a7aa",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/guizang-material-illustration/assets/prompt-template.md",
+      "source_sha256": "824c9dd900d0622068bc44030b39d3875cca38c4724dfdb4cd4ad8f4221af1f1",
+      "current_sha256": "824c9dd900d0622068bc44030b39d3875cca38c4724dfdb4cd4ad8f4221af1f1",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/guizang-material-illustration/CHANGELOG.md",
+      "source_sha256": "e7253acceaac6f2fb02b4d7bb3ddfb5db1eef31c62d22f3f43f5e3ca668e6ee9",
+      "current_sha256": "e7253acceaac6f2fb02b4d7bb3ddfb5db1eef31c62d22f3f43f5e3ca668e6ee9",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/guizang-material-illustration/HANDOFF.md",
+      "source_sha256": "00d2db50f8cc2f1e80eca296a436e07c6e3ee742e70e69e0ac84798201dc0264",
+      "current_sha256": "0f439ed7318d6f0fc0b1833d20af768bf800198e1384206aba3136c855748422",
+      "changed": true
+    },
+    {
+      "path": "references/source/skills_user/guizang-material-illustration/knowledge/knowledge.md",
+      "source_sha256": "50b3b28d33368a4d206b115a0e40c56b69227b6887babfc40276d54d07290ef6",
+      "current_sha256": "50b3b28d33368a4d206b115a0e40c56b69227b6887babfc40276d54d07290ef6",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/guizang-material-illustration/manifest.yaml",
+      "source_sha256": "5994139b088fb92f70054eafea16b8a04a27d1b32f124b2f7fe55d5c7d53ab48",
+      "current_sha256": "5994139b088fb92f70054eafea16b8a04a27d1b32f124b2f7fe55d5c7d53ab48",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/guizang-material-illustration/module.md",
+      "source_sha256": "7f7a65e7acb5083c74945865b4ccc78c52b7ea99d3b7109d88b11878db4e1697",
+      "current_sha256": "7f7a65e7acb5083c74945865b4ccc78c52b7ea99d3b7109d88b11878db4e1697",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/guizang-material-illustration/PRODUCT.md",
+      "source_sha256": "e95f466123b5c770df85de18a5e785cd2ca9d129944d88c3fd54fef5a38ffca4",
+      "current_sha256": "e95f466123b5c770df85de18a5e785cd2ca9d129944d88c3fd54fef5a38ffca4",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/guizang-material-illustration/README.md",
+      "source_sha256": "43d0538982f6462f410997a2c5073137b2594984531921f53b1e95a45070fde2",
+      "current_sha256": "fce38f5c3bc766ad7dcbaae9b4a3dfb1d39956a9859c8bb5ec208e855ceac17e",
+      "changed": true
+    },
+    {
+      "path": "references/source/skills_user/guizang-material-illustration/references/chart-beautify.md",
+      "source_sha256": "09e2541ccd7bfe049fb71fbcc7a2525ca3bfd588cb694a98af58b32408b0361b",
+      "current_sha256": "9a632a95fd9922712c99bb7b9a5e78dbb60f369e0ec32e4c93e517ba2060f104",
+      "changed": true
+    },
+    {
+      "path": "references/source/skills_user/guizang-material-illustration/references/prompt-patterns.md",
+      "source_sha256": "d4f4f704d57dadeb3b3843a7679af14dbefcb68f4150a583160ee8f133b1e42e",
+      "current_sha256": "d4f4f704d57dadeb3b3843a7679af14dbefcb68f4150a583160ee8f133b1e42e",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/guizang-material-illustration/references/qa-checklist.md",
+      "source_sha256": "33d803aec7b98f96472fb2dc29d9ffe70982427ad5e6b2d697214732405c53e9",
+      "current_sha256": "33d803aec7b98f96472fb2dc29d9ffe70982427ad5e6b2d697214732405c53e9",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/guizang-material-illustration/references/reference-gathering.md",
+      "source_sha256": "d6d610b7ce152e82c09065659ae7f4eb2f078faa91cf785924e9694e9fae51a7",
+      "current_sha256": "d6d610b7ce152e82c09065659ae7f4eb2f078faa91cf785924e9694e9fae51a7",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/guizang-material-illustration/references/style-library.md",
+      "source_sha256": "d98e5da3683e27f8974a5f7afa0fc90f71ff77e4b53ca0c494971667759d0b5a",
+      "current_sha256": "d98e5da3683e27f8974a5f7afa0fc90f71ff77e4b53ca0c494971667759d0b5a",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/guizang-material-illustration/references/use-cases-and-routing.md",
+      "source_sha256": "819fa7c6770361ead4aa89538fdf35b393b35e69f0c5efd800561e080b301c17",
+      "current_sha256": "819fa7c6770361ead4aa89538fdf35b393b35e69f0c5efd800561e080b301c17",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/guizang-material-illustration/references/visual-style-standardization.md",
+      "source_sha256": "fc3d8875d0f42e7a718bfda31783b98a94ce12f1d94b3b69fed5ce954dffdbea",
+      "current_sha256": "f9f5bb4f7f22259854d32e7682bc3f1160b413e898edb8e301e20d781cb4d8b5",
+      "changed": true
+    },
+    {
+      "path": "references/source/skills_user/guizang-material-illustration/references/visual-style.md",
+      "source_sha256": "64ba6a498fd9b14153c86ad9a9023df29bf758b081804430d819f242b8179d58",
+      "current_sha256": "64ba6a498fd9b14153c86ad9a9023df29bf758b081804430d819f242b8179d58",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/guizang-material-illustration/tests/test_skill_structure.py",
+      "source_sha256": "4f5b3547d87d477f71f267ca020e5240e9697dfc12ecb0853370dc93be1971ff",
+      "current_sha256": "4f5b3547d87d477f71f267ca020e5240e9697dfc12ecb0853370dc93be1971ff",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/guizang-material-illustration/VERSION",
+      "source_sha256": "e9dd8507f4bf0c6f42458e41aea833ad0bd3f6127272335eee9bf4d58541ed67",
+      "current_sha256": "e9dd8507f4bf0c6f42458e41aea833ad0bd3f6127272335eee9bf4d58541ed67",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/guizang-material-illustration/workflow/workflow.md",
+      "source_sha256": "992c9ba3889bccc9afd4a9fb93327de0bcdcc91d296f0c40fc95d4cadb2f0aca",
+      "current_sha256": "992c9ba3889bccc9afd4a9fb93327de0bcdcc91d296f0c40fc95d4cadb2f0aca",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/ip-character-definition/module.md",
+      "source_sha256": "5ef132a861a4e5cc559b45be187b255ae0fd36ac110821101fed21007ad716c2",
+      "current_sha256": "8f479688f7ffd18cec5d0984c60442616ab618a7f082a5af306778f48981e9c6",
+      "changed": true
+    },
+    {
+      "path": "references/source/skills_user/ip-design-os-master/extensions/EXT-ASSET-INTERFACE.md",
+      "source_sha256": "ddc822e8d5158334608dbb60d889638a367cc0da62448365f47b770305b90102",
+      "current_sha256": "ddc822e8d5158334608dbb60d889638a367cc0da62448365f47b770305b90102",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/ip-design-os-master/extensions/EXT-COLOR.md",
+      "source_sha256": "5aace6469904bf43ef9321e7968d4c010aa0e67f5f16352bca0152939aaa6a42",
+      "current_sha256": "5aace6469904bf43ef9321e7968d4c010aa0e67f5f16352bca0152939aaa6a42",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/ip-design-os-master/extensions/EXT-POSTER.md",
+      "source_sha256": "44e54dfc9f29aeb40a993f358a8fc56d941d5c3444d545d8570fa00af34bf919",
+      "current_sha256": "44e54dfc9f29aeb40a993f358a8fc56d941d5c3444d545d8570fa00af34bf919",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/ip-design-os-master/extensions/EXT-SIDE-CHARACTER.md",
+      "source_sha256": "90aaf28afb698842c6fd2156d4a697adb6122efd60c42cfee6f7f01cacd9bded",
+      "current_sha256": "90aaf28afb698842c6fd2156d4a697adb6122efd60c42cfee6f7f01cacd9bded",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/ip-design-os-master/extensions/EXT-TEXTQA.md",
+      "source_sha256": "d87b19fea50f1e4a739c08e72d7d1ab31814feeda148f09dbe46eccc5ae2323a",
+      "current_sha256": "d87b19fea50f1e4a739c08e72d7d1ab31814feeda148f09dbe46eccc5ae2323a",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/ip-design-os-master/extensions/EXT-THREEVIEW.md",
+      "source_sha256": "83c522e18464eb627e1bf3a361a5b60cf4dbe7ee0105536f1e7b6a4cde91145c",
+      "current_sha256": "83c522e18464eb627e1bf3a361a5b60cf4dbe7ee0105536f1e7b6a4cde91145c",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/ip-design-os-master/extensions/EXT-WORKWEAR.md",
+      "source_sha256": "bb52234b93661fb97aa2708667c4115ca418dc8888724d2e244ad01936770c23",
+      "current_sha256": "bb52234b93661fb97aa2708667c4115ca418dc8888724d2e244ad01936770c23",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/ip-design-os-master/module.md",
+      "source_sha256": "be4d1e912d0808f5555849691b3b8b611bde817a8cadd7a62bf603fd210e2032",
+      "current_sha256": "06df006885169a2fdb837fcbe78896b6f29abfc0956393b2b070a9fc80da9841",
+      "changed": true
+    },
+    {
+      "path": "references/source/skills_user/ip-design-os-master/references/comic_workflow.md",
+      "source_sha256": "c8a26a39d0dc08de4c7574e6e4eeda0debc69e9ed17f16a72f8effae32fca4f3",
+      "current_sha256": "60db5617490d7b5f2abf402bd49d4521c73a77524c8fa42d8cdffc101f44e7b9",
+      "changed": true
+    },
+    {
+      "path": "references/source/skills_user/ip-design-os-master/references/master_workflow.md",
+      "source_sha256": "c28c807a2b607b3f4e8959084bc2ef875faf84f9430f6e1bb97cbf4bcb384270",
+      "current_sha256": "0ba96ddc076709d1805adba9c3cbf696852deb5b329bf0001325e0cfb9a835f5",
+      "changed": true
+    },
+    {
+      "path": "references/source/skills_user/ip-design-os-master/references/resource_library/00_MASTER/00_SKILL_IDENTITY.md",
+      "source_sha256": "3f6ff3f06bd05e1b6c7ed47b53e54fdf3585a2b98f8682299d1f3cf3b697adf7",
+      "current_sha256": "3f6ff3f06bd05e1b6c7ed47b53e54fdf3585a2b98f8682299d1f3cf3b697adf7",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/ip-design-os-master/references/resource_library/00_MASTER/01_SKILL_TRIGGER.md",
+      "source_sha256": "911a8e8a444ff4f563c7ea3455314f0ed8f1185c75e33cd63d1af54671d3c4cc",
+      "current_sha256": "911a8e8a444ff4f563c7ea3455314f0ed8f1185c75e33cd63d1af54671d3c4cc",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/ip-design-os-master/references/resource_library/00_MASTER/02_INPUT_SCHEMA.md",
+      "source_sha256": "9f0881d3abe8024d625d6ddc17035ba9dfa4530415eaa05aed64b92b55c17bbe",
+      "current_sha256": "9f0881d3abe8024d625d6ddc17035ba9dfa4530415eaa05aed64b92b55c17bbe",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/ip-design-os-master/references/resource_library/00_MASTER/03_WORKFLOW.md",
+      "source_sha256": "fa07b135645dba19221f5d4382a0c354253c9eb558a3d6f44379ef802c2c352c",
+      "current_sha256": "fa07b135645dba19221f5d4382a0c354253c9eb558a3d6f44379ef802c2c352c",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/ip-design-os-master/references/resource_library/00_MASTER/04_STATE_LOCK_RUNTIME.md",
+      "source_sha256": "230134139bff5a745c76602cf0578d22ad3bb024d2cb0293d1931d7c690fe365",
+      "current_sha256": "230134139bff5a745c76602cf0578d22ad3bb024d2cb0293d1931d7c690fe365",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/ip-design-os-master/references/resource_library/00_MASTER/05_RESOURCE_SCHEMA.md",
+      "source_sha256": "d44ed55cfa8a63d276e7f281bc6719fc2e0424479af4397e70a8083a82a021a6",
+      "current_sha256": "d44ed55cfa8a63d276e7f281bc6719fc2e0424479af4397e70a8083a82a021a6",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/ip-design-os-master/references/resource_library/00_MASTER/06_NAMING_TAG_SOURCE.md",
+      "source_sha256": "02d30b2707c622f5c1e186459be181dd597fa58ea411758a622ba4ba71c956d2",
+      "current_sha256": "02d30b2707c622f5c1e186459be181dd597fa58ea411758a622ba4ba71c956d2",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/ip-design-os-master/references/resource_library/00_MASTER/07_QA_RULE.md",
+      "source_sha256": "25b26d5cf09a88d47e5c19c8a210e8a09f8795d5ec51ca0a21c10cf887c6808d",
+      "current_sha256": "25b26d5cf09a88d47e5c19c8a210e8a09f8795d5ec51ca0a21c10cf887c6808d",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/ip-design-os-master/references/resource_library/00_MASTER/08_PACK_PROTOCOL.md",
+      "source_sha256": "aa18ee8237131cb2383184af94e015b47bb5b2d1c4a362eca23e442a9887441b",
+      "current_sha256": "aa18ee8237131cb2383184af94e015b47bb5b2d1c4a362eca23e442a9887441b",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/ip-design-os-master/references/resource_library/00_MASTER/09_ITERATION_VERSION.md",
+      "source_sha256": "2169f30b96517299ac2007c7ffd47dd866c0b9896f3ad9a45844cfa57cce0867",
+      "current_sha256": "2169f30b96517299ac2007c7ffd47dd866c0b9896f3ad9a45844cfa57cce0867",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/ip-design-os-master/references/resource_library/00_MASTER/10_MASTER_SKILL.md",
+      "source_sha256": "8f28afdbc718e7e32d286f735f053585e4d156e3105bd88159c0809a710cb346",
+      "current_sha256": "8f28afdbc718e7e32d286f735f053585e4d156e3105bd88159c0809a710cb346",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/ip-design-os-master/references/resource_library/README.md",
+      "source_sha256": "0a675c70d6af7d1cbd2b1c25365d4790b6e0dddf97309db0571af2146ffd28f4",
+      "current_sha256": "0a675c70d6af7d1cbd2b1c25365d4790b6e0dddf97309db0571af2146ffd28f4",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/ip-design-os-master/references/visual_design_system.md",
+      "source_sha256": "cddc7ba74c0edea04e1be8fc876eb4e5bffb363502481cf67a0e732e2124b9bf",
+      "current_sha256": "903966bb1337091b0a2e8af4c8363f0094b3f6277fa8faf5a381c7e8aa418ca2",
+      "changed": true
+    },
+    {
+      "path": "references/source/skills_user/ip-design-os-master/runtime/ipos.py",
+      "source_sha256": "5b4d1d6b0b44c23a3c41ca5994d6689a2cbc0c219e2f36978ce26bae8c7d2706",
+      "current_sha256": "5b4d1d6b0b44c23a3c41ca5994d6689a2cbc0c219e2f36978ce26bae8c7d2706",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/ip-extension-workflow-master/module.md",
+      "source_sha256": "b1e03cd099d69a763dce136c52bbdce856f24cc82377ef3da984d7704d0d7b2d",
+      "current_sha256": "b1e03cd099d69a763dce136c52bbdce856f24cc82377ef3da984d7704d0d7b2d",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/ip-extension-workflow-master/references/comic_workflow.md",
+      "source_sha256": "c8a26a39d0dc08de4c7574e6e4eeda0debc69e9ed17f16a72f8effae32fca4f3",
+      "current_sha256": "60db5617490d7b5f2abf402bd49d4521c73a77524c8fa42d8cdffc101f44e7b9",
+      "changed": true
+    },
+    {
+      "path": "references/source/skills_user/ip-extension-workflow-master/references/master_workflow.md",
+      "source_sha256": "c28c807a2b607b3f4e8959084bc2ef875faf84f9430f6e1bb97cbf4bcb384270",
+      "current_sha256": "0ba96ddc076709d1805adba9c3cbf696852deb5b329bf0001325e0cfb9a835f5",
+      "changed": true
+    },
+    {
+      "path": "references/source/skills_user/ip-extension-workflow-master/references/resource_library/00_MASTER/00_SKILL_IDENTITY.md",
+      "source_sha256": "3f6ff3f06bd05e1b6c7ed47b53e54fdf3585a2b98f8682299d1f3cf3b697adf7",
+      "current_sha256": "3f6ff3f06bd05e1b6c7ed47b53e54fdf3585a2b98f8682299d1f3cf3b697adf7",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/ip-extension-workflow-master/references/resource_library/00_MASTER/01_SKILL_TRIGGER.md",
+      "source_sha256": "911a8e8a444ff4f563c7ea3455314f0ed8f1185c75e33cd63d1af54671d3c4cc",
+      "current_sha256": "911a8e8a444ff4f563c7ea3455314f0ed8f1185c75e33cd63d1af54671d3c4cc",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/ip-extension-workflow-master/references/resource_library/00_MASTER/02_INPUT_SCHEMA.md",
+      "source_sha256": "9f0881d3abe8024d625d6ddc17035ba9dfa4530415eaa05aed64b92b55c17bbe",
+      "current_sha256": "9f0881d3abe8024d625d6ddc17035ba9dfa4530415eaa05aed64b92b55c17bbe",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/ip-extension-workflow-master/references/resource_library/00_MASTER/03_WORKFLOW.md",
+      "source_sha256": "fa07b135645dba19221f5d4382a0c354253c9eb558a3d6f44379ef802c2c352c",
+      "current_sha256": "fa07b135645dba19221f5d4382a0c354253c9eb558a3d6f44379ef802c2c352c",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/ip-extension-workflow-master/references/resource_library/00_MASTER/04_STATE_LOCK_RUNTIME.md",
+      "source_sha256": "230134139bff5a745c76602cf0578d22ad3bb024d2cb0293d1931d7c690fe365",
+      "current_sha256": "230134139bff5a745c76602cf0578d22ad3bb024d2cb0293d1931d7c690fe365",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/ip-extension-workflow-master/references/resource_library/00_MASTER/05_RESOURCE_SCHEMA.md",
+      "source_sha256": "d44ed55cfa8a63d276e7f281bc6719fc2e0424479af4397e70a8083a82a021a6",
+      "current_sha256": "d44ed55cfa8a63d276e7f281bc6719fc2e0424479af4397e70a8083a82a021a6",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/ip-extension-workflow-master/references/resource_library/00_MASTER/06_NAMING_TAG_SOURCE.md",
+      "source_sha256": "02d30b2707c622f5c1e186459be181dd597fa58ea411758a622ba4ba71c956d2",
+      "current_sha256": "02d30b2707c622f5c1e186459be181dd597fa58ea411758a622ba4ba71c956d2",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/ip-extension-workflow-master/references/resource_library/00_MASTER/07_QA_RULE.md",
+      "source_sha256": "25b26d5cf09a88d47e5c19c8a210e8a09f8795d5ec51ca0a21c10cf887c6808d",
+      "current_sha256": "25b26d5cf09a88d47e5c19c8a210e8a09f8795d5ec51ca0a21c10cf887c6808d",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/ip-extension-workflow-master/references/resource_library/00_MASTER/08_PACK_PROTOCOL.md",
+      "source_sha256": "aa18ee8237131cb2383184af94e015b47bb5b2d1c4a362eca23e442a9887441b",
+      "current_sha256": "aa18ee8237131cb2383184af94e015b47bb5b2d1c4a362eca23e442a9887441b",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/ip-extension-workflow-master/references/resource_library/00_MASTER/09_ITERATION_VERSION.md",
+      "source_sha256": "2169f30b96517299ac2007c7ffd47dd866c0b9896f3ad9a45844cfa57cce0867",
+      "current_sha256": "2169f30b96517299ac2007c7ffd47dd866c0b9896f3ad9a45844cfa57cce0867",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/ip-extension-workflow-master/references/resource_library/00_MASTER/10_MASTER_SKILL.md",
+      "source_sha256": "8f28afdbc718e7e32d286f735f053585e4d156e3105bd88159c0809a710cb346",
+      "current_sha256": "8f28afdbc718e7e32d286f735f053585e4d156e3105bd88159c0809a710cb346",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/ip-extension-workflow-master/references/resource_library/README.md",
+      "source_sha256": "0a675c70d6af7d1cbd2b1c25365d4790b6e0dddf97309db0571af2146ffd28f4",
+      "current_sha256": "0a675c70d6af7d1cbd2b1c25365d4790b6e0dddf97309db0571af2146ffd28f4",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/ip-extension-workflow-master/references/visual_design_system.md",
+      "source_sha256": "cddc7ba74c0edea04e1be8fc876eb4e5bffb363502481cf67a0e732e2124b9bf",
+      "current_sha256": "903966bb1337091b0a2e8af4c8363f0094b3f6277fa8faf5a381c7e8aa418ca2",
+      "changed": true
+    },
+    {
+      "path": "references/source/skills_user/ip-sticker-gif-batch/module.md",
+      "source_sha256": "606a64cc0c836f3649f82ee5c555c1d5c243ba8674ef068641c55fb71e5291d8",
+      "current_sha256": "0b7df5ecfe9cc91e2e4985c8a07bdd51a68bc545ac9b34988726798f35aeca38",
+      "changed": true
+    },
+    {
+      "path": "references/source/skills_user/ip-sticker-gif-batch/references/generation-prompt.md",
+      "source_sha256": "9b40a87a0a6b2a11ebf8c4e66810ad2eb174a4bcd06bb936a8ed97527e9b4b01",
+      "current_sha256": "cc15a8941e9a75236a0d9f9a19a778927ee06e1ec7694b05d773f3d4d380cf17",
+      "changed": true
+    },
+    {
+      "path": "references/source/skills_user/ip-sticker-gif-batch/references/gif-compression.md",
+      "source_sha256": "58f6bc39297c7d1ead709595341fb834ed9162cb0cefd795e695ca65018398b6",
+      "current_sha256": "58f6bc39297c7d1ead709595341fb834ed9162cb0cefd795e695ca65018398b6",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/ip-sticker-gif-batch/references/motion-library.md",
+      "source_sha256": "43cc2e3aef67ad6b5c0eedbe07d673a69ece25e700b06313466dea508e920dab",
+      "current_sha256": "43cc2e3aef67ad6b5c0eedbe07d673a69ece25e700b06313466dea508e920dab",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/ip-sticker-gif-batch/references/qa-checklist.md",
+      "source_sha256": "ebbdce6519e89d0b59e50284f2e0218b8aeb9c47ab578a1fd7108f376423a023",
+      "current_sha256": "ebbdce6519e89d0b59e50284f2e0218b8aeb9c47ab578a1fd7108f376423a023",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/ip-visual-report-curation/module.md",
+      "source_sha256": "84a46b2bc673fdee98f5071bdaf0f0c45300df960517057ece56096c3a6dc5d7",
+      "current_sha256": "84a46b2bc673fdee98f5071bdaf0f0c45300df960517057ece56096c3a6dc5d7",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/ip-visual-report-curation/references/design-system.md",
+      "source_sha256": "0115af8ea3d71efcfd9b6a15e0e93dc0c029ad9d60c7a558b83dc1c24fea03e6",
+      "current_sha256": "0115af8ea3d71efcfd9b6a15e0e93dc0c029ad9d60c7a558b83dc1c24fea03e6",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/ip-visual-report-curation/references/stage-modes.md",
+      "source_sha256": "edb335b24aa19cb6528b81ddb59d2bfb4745bf7d6d5eddc59f25d86c5b4a531e",
+      "current_sha256": "edb335b24aa19cb6528b81ddb59d2bfb4745bf7d6d5eddc59f25d86c5b4a531e",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/ipos-comic/module.md",
+      "source_sha256": "b793a0dc60d49e7c01e1246c77c57eb884658b8361e4605380ccc7b1068c130f",
+      "current_sha256": "19abc8f62260d08a4722b1998cc7ad98d78ddcb798a97ff955a33ee1bc685ac0",
+      "changed": true
+    },
+    {
+      "path": "references/source/skills_user/ipos-static-emoji/CHANGELOG.md",
+      "source_sha256": "54d488cd58a31e1d27551071ceb2008ec1e4ed7bb163955ae04d614b61764661",
+      "current_sha256": "b980f89aabc9b1e8d17c7c87fa82aafaca35eef8797822c8c111539560669af6",
+      "changed": true
+    },
+    {
+      "path": "references/source/skills_user/ipos-static-emoji/manifest.yaml",
+      "source_sha256": "227d3417b8e71ed2cbc12a26b04fcd236b7d7eb1bdca48c6ee9236d7e4604f5f",
+      "current_sha256": "227d3417b8e71ed2cbc12a26b04fcd236b7d7eb1bdca48c6ee9236d7e4604f5f",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/ipos-static-emoji/module.md",
+      "source_sha256": "edc361293f1e98d18e7b8fa6471c9121dfdee9d27c3c251a66d08b0ab5d7d524",
+      "current_sha256": "a54afffd659512f47919961ccc7c3ffe2a71192850cb2c316679e9bd02267d52",
+      "changed": true
+    },
+    {
+      "path": "references/source/skills_user/ipos-static-emoji/README.md",
+      "source_sha256": "a23f2486c78bba083169217831654a1b305d3525d7455166dfccb5ffce2fd151",
+      "current_sha256": "a23f2486c78bba083169217831654a1b305d3525d7455166dfccb5ffce2fd151",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/ipos-static-emoji/VERSION",
+      "source_sha256": "d8bb74080a94aa97d78e90f9a656c6a75216e55736f53d5433a0812c5dbc2ec4",
+      "current_sha256": "d8bb74080a94aa97d78e90f9a656c6a75216e55736f53d5433a0812c5dbc2ec4",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/ipos-visual-design-standard/module.md",
+      "source_sha256": "d8d45d3d509e71c90358848cd4a44b8ab6a93bcfab011edeb9202b5c3c412dbc",
+      "current_sha256": "39b0c1d6fbe91f4ec955736fe73a60b6be4b894700aa664f8527520880882b03",
+      "changed": true
+    },
+    {
+      "path": "references/source/skills_user/photo-abstract-editorial/agents/openai.yaml",
+      "source_sha256": "cc3217c3ded50dde06b6aa628cd9cdc61e0bb988a3d58e30492895622b1ca75f",
+      "current_sha256": "cc3217c3ded50dde06b6aa628cd9cdc61e0bb988a3d58e30492895622b1ca75f",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/photo-abstract-editorial/LICENSE.md",
+      "source_sha256": "9b4c0f3e94ceecf22c7a632d794d0e4e4219b89e0c80769568cdac2a16a7d91c",
+      "current_sha256": "9b4c0f3e94ceecf22c7a632d794d0e4e4219b89e0c80769568cdac2a16a7d91c",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/photo-abstract-editorial/module.md",
+      "source_sha256": "83818269e300ec307e79eb23ea273646200b181cc638c70a28fdfcb554235f14",
+      "current_sha256": "83818269e300ec307e79eb23ea273646200b181cc638c70a28fdfcb554235f14",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/photo-abstract-editorial/pay/AliPay.jpg",
+      "source_sha256": "d13c1a453c92e58b41590576e0553dbee038b27d0d5c948f9179441f94698faa",
+      "current_sha256": "d13c1a453c92e58b41590576e0553dbee038b27d0d5c948f9179441f94698faa",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/photo-abstract-editorial/pay/WechatPay.jpg",
+      "source_sha256": "8ecc5867e2fee78644b5fae34569993d94336578de9254db2f7e350c3285827a",
+      "current_sha256": "8ecc5867e2fee78644b5fae34569993d94336578de9254db2f7e350c3285827a",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/photo-abstract-editorial/README.md",
+      "source_sha256": "f4c4057b457724095a42b1873c3a50e332c1e9a89ee82067390b43d9128d8097",
+      "current_sha256": "7fdee57e83b26d6944803b6e08aa943e1ca05fb89a0ea4bd1944dcdaeb044b00",
+      "changed": true
+    },
+    {
+      "path": "references/source/skills_user/photo-abstract-editorial/references/photo-abstract-editorial-prompt.en.md",
+      "source_sha256": "3c1160c2d4491be946c4a4ecb1c3430f68374e096252411008868b0607f3bf49",
+      "current_sha256": "3c1160c2d4491be946c4a4ecb1c3430f68374e096252411008868b0607f3bf49",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/photo-abstract-editorial/references/photo-abstract-editorial-prompt.zh-CN.md",
+      "source_sha256": "a9652d46202e1153490387dc222b0a9b1918aa88706d5d7dd45cb16d599ad051",
+      "current_sha256": "16c75e1159b701ba51a8b2b2d53bea312d8be9327af3ff44fbce886cd933d8a9",
+      "changed": true
+    },
+    {
+      "path": "references/source/skills_user/seh-knowledge-hub/module.md",
+      "source_sha256": "56b970a2ff1e4b2e80f0cb81db864f6caa1c4b34f46c27b6fcfe56fb82b4f567",
+      "current_sha256": "aff58db7dc03704881a72cb4a75fec0495a09550015f440f58177d6d3cc29a8d",
+      "changed": true
+    },
+    {
+      "path": "references/source/skills_user/seh-skill-manager/module.md",
+      "source_sha256": "03d39c89b40c22b80c34cf7ca359ff83868115a58506802a6d201acf9cc0c341",
+      "current_sha256": "03d39c89b40c22b80c34cf7ca359ff83868115a58506802a6d201acf9cc0c341",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/seh-skill-manager/references/seh-overview.md",
+      "source_sha256": "38ff8cb25af45c6ec65df92154cf2d3ec60422e983ebca0b158d820d60095af4",
+      "current_sha256": "38ff8cb25af45c6ec65df92154cf2d3ec60422e983ebca0b158d820d60095af4",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/seh-skill-manager/scripts/seh_pipeline.py",
+      "source_sha256": "9cd3d4294cab1fd1eebf003cc066a8fd5a584ee7d36adc6578424ac8eae13def",
+      "current_sha256": "9cd3d4294cab1fd1eebf003cc066a8fd5a584ee7d36adc6578424ac8eae13def",
+      "changed": false
+    },
+    {
+      "path": "references/source/skills_user/wip-resource-library/module.md",
+      "source_sha256": "fa58f4df32902e554181dc2180a2546d60ebbb7723a4c547106098e05f24110b",
+      "current_sha256": "fa58f4df32902e554181dc2180a2546d60ebbb7723a4c547106098e05f24110b",
+      "changed": false
+    },
+    {
+      "path": "scripts/project_runtime.py",
+      "source_sha256": "e6349a274fc5a485cfc37e016c9e64236779f73e35c1caf3f101deb83dc37d85",
+      "current_sha256": "e6349a274fc5a485cfc37e016c9e64236779f73e35c1caf3f101deb83dc37d85",
+      "changed": false
+    },
+    {
+      "path": "SKILL.md",
+      "source_sha256": "b8b5dfb31555532550fd15e53ec2b178b5d36db1ee30d157b3e038937cf80680",
+      "current_sha256": "b94e01f80782b79b6917c80927c17ca8a0ac1b66408a6a5420ee392dfc5a3cfa",
+      "changed": true
+    },
+    {
+      "path": "tests/test_runtime.py",
+      "source_sha256": "a1523fa4cdfea13023169415dcdd190a4447f559cc9bc89dd2418db879512381",
+      "current_sha256": "a1523fa4cdfea13023169415dcdd190a4447f559cc9bc89dd2418db879512381",
+      "changed": false
+    }
+  ],
+  "status": "CASE_FREE_DERIVATIVE_RUNTIME_UNVERIFIED",
+  "count_change": {
+    "static": 24,
+    "gif_on_request": 7,
+    "total": 31,
+    "basis": "explicit user reply"
+  },
+  "repository_import": {
+    "date": "2026-10-11",
+    "excluded_metadata": ".git directories are omitted; production rules are unchanged",
+    "source_delivery_manifest_sha256": "ce2dc31ef30e620909052b19e83a91b44b3225fd8156e08d9d6ef51d864b199c"
+  }
+}

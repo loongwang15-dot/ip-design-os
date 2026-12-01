@@ -1,0 +1,15 @@
+{
+  "system": "SEH",
+  "version": "v2.3",
+  "package": "SEH_v2.3_Lovart_Migration_SourceRecovered_v1.2",
+  "task": "Existing All Skills -> Lovart Custom Skills Full Migration",
+  "registry_count": 16,
+  "recovered_canonical_sources": 15,
+  "blocked_sources": 1,
+  "removed_skills": [
+    "IPOS-PRESENTATION-001 统一版式汇报方案 / Presentation (removed from the whole package per user request)"
+  ],
+  "rebuild_note": "8 sources rebuilt from session-read content because local originals were unreachable; byte-level verification pending against user originals",
+  "global_status": "SOURCE_RECOVERED_PENDING_RUNTIME",
+  "reason": "Canonical sources recovered for 15/16 skills. WIP-RESOURCE-001 工伤预防资源库 recovered from user-provided V1.1.0 spec directory (12 files). IPOS-PRESENTATION-001 removed from the whole package. Only IPOS-QA-001 (QA Framework) still lacks recoverable source. Runtime Test Suite and Regression QA not yet executed."
+}

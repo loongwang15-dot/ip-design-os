@@ -1,0 +1,15 @@
+{
+  "skill_id": "ip-design-os-unified",
+  "name": "IP Design OS 一体化Skill（去案例版）",
+  "version": "0.1.1",
+  "category": "ip-design-production",
+  "status": "candidate-runtime-unverified",
+  "dependencies": [
+    "image-video-tools",
+    "active-resource-pack",
+    "qa-file-tools"
+  ],
+  "methodology_version": "2.3.0",
+  "created": "2026-10-11",
+  "updated": "2026-10-11"
+}
